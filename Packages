@@ -618,13 +618,13 @@ Package: com.hunter.nova
 Version: 1.4.2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
-Installed-Size: 820
+Installed-Size: 836
 Depends: mobilesubstrate | ellekit
 Filename: ./debs/com.hunter.nova_1.4.2_iphoneos-arm64.deb
-Size: 236788
-MD5sum: c36cf5be18f4b7b66412181720faaecb
-SHA1: f1fecf75db2262e058a3cdf07f4f84656fb8459c
-SHA256: b8a9c53127f530ab7457eaa36b4f46b9e4cd79418c4e31579dc4d0ba5713a855
+Size: 238974
+MD5sum: 17e2ee7598e4cff41351020f14fb44df
+SHA1: 22f0cefb1e1a1fb36e5bc16d0d84a3a4fce41e0e
+SHA256: 0fa5796c2ec8a378973938d43994abe5db477290137bd5d625f98466d29e2630
 Section: Tweaks
 Description: Silver and Blood Mod Menu by @m0hmm3d — Ally Damage Multiplier (1x-50x), High Burst Mode, Zero Energy Cost & Full Blood, Weaken Enemy Attack, Defense Multiplier, Full Ally Protection, Instant Heal & Wave Clear!
 Author: m0hammed
@@ -636,13 +636,13 @@ Package: com.hunter.nova
 Version: 1.4.2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
-Installed-Size: 820
+Installed-Size: 836
 Depends: mobilesubstrate | ellekit
 Filename: ./debs/com.hunter.nova_1.4.2_iphoneos-arm64e.deb
-Size: 455272
-MD5sum: 7cb8227854d4912088d24bbf145b2094
-SHA1: f1093d2a9b3bf76228f41a9064c01c975f9cfc38
-SHA256: 58b52ed312a3ea49602ec888dcff9a3a95ef7f311a0d8af3144be2ddb8411239
+Size: 456656
+MD5sum: 61f07aad80b85e10a80c4dac4907b218
+SHA1: 21853a7f61759f25923e920c81fa68a728b85251
+SHA256: 21847a7ea5a0cf8b42233938f24280dbd5681405d21e8b032a0bf287decc0cdb
 Section: Tweaks
 Description: Silver and Blood Mod Menu by @m0hmm3d — Ally Damage Multiplier (1x-50x), High Burst Mode, Zero Energy Cost & Full Blood, Weaken Enemy Attack, Defense Multiplier, Full Ally Protection, Instant Heal & Wave Clear!
 Author: m0hammed
