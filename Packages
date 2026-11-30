@@ -618,15 +618,15 @@ Package: com.hunter.nova
 Version: 1.4.2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
-Installed-Size: 596
+Installed-Size: 820
 Depends: mobilesubstrate | ellekit
 Filename: ./debs/com.hunter.nova_1.4.2_iphoneos-arm64.deb
-Size: 140714
-MD5sum: 4063997b54ea27c465170e86e6259f48
-SHA1: 267245b8aea66a73875d67a3b29a997de0aecaa0
-SHA256: 5ca9c6cfdf36d87cfb48572ab6245b600f71dd32854e5d286f2312a85f40d9df
+Size: 236788
+MD5sum: c36cf5be18f4b7b66412181720faaecb
+SHA1: f1fecf75db2262e058a3cdf07f4f84656fb8459c
+SHA256: b8a9c53127f530ab7457eaa36b4f46b9e4cd79418c4e31579dc4d0ba5713a855
 Section: Tweaks
-Description: Silver and Blood Mod Menu by m0hammed! Features: Damage Multiplier, High Burst Mode, Zero Energy Cost & Full Blood, Weaken Enemy Attack, Defense Multiplier, Full Ally Protection.
+Description: Silver and Blood Mod Menu by @m0hmm3d — Ally Damage Multiplier (1x-50x), High Burst Mode, Zero Energy Cost & Full Blood, Weaken Enemy Attack, Defense Multiplier, Full Ally Protection, Instant Heal & Wave Clear!
 Author: m0hammed
 Name: Silver and Blood Cheats
 Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.nova.png
@@ -636,15 +636,15 @@ Package: com.hunter.nova
 Version: 1.4.2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
-Installed-Size: 596
+Installed-Size: 820
 Depends: mobilesubstrate | ellekit
 Filename: ./debs/com.hunter.nova_1.4.2_iphoneos-arm64e.deb
-Size: 259032
-MD5sum: 930abb56265e06775756038505565a14
-SHA1: 7b7f221b28f85be8a52de17c6cae659431d8a3e4
-SHA256: fb7d737fecfdddefefc2d4123e83f94856286c92e6bf40fda1619225e65e5d78
+Size: 455272
+MD5sum: 7cb8227854d4912088d24bbf145b2094
+SHA1: f1093d2a9b3bf76228f41a9064c01c975f9cfc38
+SHA256: 58b52ed312a3ea49602ec888dcff9a3a95ef7f311a0d8af3144be2ddb8411239
 Section: Tweaks
-Description: Silver and Blood Mod Menu by m0hammed! Features: Damage Multiplier, High Burst Mode, Zero Energy Cost & Full Blood, Weaken Enemy Attack, Defense Multiplier, Full Ally Protection.
+Description: Silver and Blood Mod Menu by @m0hmm3d — Ally Damage Multiplier (1x-50x), High Burst Mode, Zero Energy Cost & Full Blood, Weaken Enemy Attack, Defense Multiplier, Full Ally Protection, Instant Heal & Wave Clear!
 Author: m0hammed
 Name: Silver and Blood Cheats
 Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.nova.png

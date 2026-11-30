@@ -873,20 +873,20 @@
     "_comment": "Silver and Blood (com.hunter.nova v1.4.2)",
     "0x462369c": "il2cpp:UnityFramework::com.muf.statescriptx::StateScriptObject::FixedUpdate::1",
     "0x4623d1c": "il2cpp:UnityFramework::com.muf.statescriptx::StateScriptObject::Update::1",
-    "0x16bbc44": "sym:UnityFramework:_xluaL_loadbuffer",
-    "0x16bb9ac": "sym:UnityFramework:_lua_pcall",
-    "0x1669958": "sym:UnityFramework:_lua_gettop",
-    "0x1669990": "sym:UnityFramework:_lua_settop",
-    "0x166a4c8": "sym:UnityFramework:_lua_tolstring"
+    "0x16bbc44": "sym:UnityFramework::_xluaL_loadbuffer",
+    "0x16bb9ac": "sym:UnityFramework::_lua_pcall",
+    "0x1669958": "sym:UnityFramework::_lua_gettop",
+    "0x1669990": "sym:UnityFramework::_lua_settop",
+    "0x166a4c8": "sym:UnityFramework::_lua_tolstring"
   },
   "com.moonton.silverblood.ap": {
     "_comment": "Silver and Blood (com.hunter.nova v1.4.2)",
     "0x462369c": "il2cpp:UnityFramework::com.muf.statescriptx::StateScriptObject::FixedUpdate::1",
     "0x4623d1c": "il2cpp:UnityFramework::com.muf.statescriptx::StateScriptObject::Update::1",
-    "0x16bbc44": "sym:UnityFramework:_xluaL_loadbuffer",
-    "0x16bb9ac": "sym:UnityFramework:_lua_pcall",
-    "0x1669958": "sym:UnityFramework:_lua_gettop",
-    "0x1669990": "sym:UnityFramework:_lua_settop",
-    "0x166a4c8": "sym:UnityFramework:_lua_tolstring"
+    "0x16bbc44": "sym:UnityFramework::_xluaL_loadbuffer",
+    "0x16bb9ac": "sym:UnityFramework::_lua_pcall",
+    "0x1669958": "sym:UnityFramework::_lua_gettop",
+    "0x1669990": "sym:UnityFramework::_lua_settop",
+    "0x166a4c8": "sym:UnityFramework::_lua_tolstring"
   }
 }
