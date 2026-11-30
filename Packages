@@ -614,6 +614,42 @@ Name: NFS No Limits Mod Menu (C++ & Lua)
 Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.nfsnolimits.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.nfsnolimits.json
 
+Package: com.hunter.nova
+Version: 1.4.2
+Architecture: iphoneos-arm64
+Maintainer: m0hammed
+Installed-Size: 596
+Depends: mobilesubstrate | ellekit
+Filename: ./debs/com.hunter.nova_1.4.2_iphoneos-arm64.deb
+Size: 140714
+MD5sum: 4063997b54ea27c465170e86e6259f48
+SHA1: 267245b8aea66a73875d67a3b29a997de0aecaa0
+SHA256: 5ca9c6cfdf36d87cfb48572ab6245b600f71dd32854e5d286f2312a85f40d9df
+Section: Tweaks
+Description: Silver and Blood Mod Menu by m0hammed! Features: Damage Multiplier, High Burst Mode, Zero Energy Cost & Full Blood, Weaken Enemy Attack, Defense Multiplier, Full Ally Protection.
+Author: m0hammed
+Name: Silver and Blood Cheats
+Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.nova.png
+SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.nova.json
+
+Package: com.hunter.nova
+Version: 1.4.2
+Architecture: iphoneos-arm64e
+Maintainer: m0hammed
+Installed-Size: 596
+Depends: mobilesubstrate | ellekit
+Filename: ./debs/com.hunter.nova_1.4.2_iphoneos-arm64e.deb
+Size: 259032
+MD5sum: 930abb56265e06775756038505565a14
+SHA1: 7b7f221b28f85be8a52de17c6cae659431d8a3e4
+SHA256: fb7d737fecfdddefefc2d4123e83f94856286c92e6bf40fda1619225e65e5d78
+Section: Tweaks
+Description: Silver and Blood Mod Menu by m0hammed! Features: Damage Multiplier, High Burst Mode, Zero Energy Cost & Full Blood, Weaken Enemy Attack, Defense Multiplier, Full Ally Protection.
+Author: m0hammed
+Name: Silver and Blood Cheats
+Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.nova.png
+SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.nova.json
+
 Package: com.hunter.nte
 Version: 1.5.0
 Architecture: iphoneos-arm64

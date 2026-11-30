@@ -1,0 +1,39 @@
+{
+  "minVersion": "0.4",
+  "headerImage": "https://uae0o.github.io/ios-mod/icons/com.hunter.nova.png",
+  "tintColor": "#58a6ff",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "useMargins": true,
+          "title": "Silver and Blood Mod Menu"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Hack Features\n- **Enable Damage Multiplier** (1x - 50x Ally Attack & lowers Enemy Defense)\n- **High Burst Mode (50x)** (Instant 50x Ally Attack & drops Enemy HP/DEF to minimum)\n- **Zero Energy Cost & Full Blood** (Free MaxSkill Ultimates & full Blood energy bar)\n- **Weaken Enemy Attack** (0.0x - 1.0x Enemy Attack scale)\n- **Enable Defense Multiplier** (1x - 50x Ally Physical & Magical Defense)\n- **Full Ally Protection (Endless HP)** (Locks Ally HP at Max)\n- **Heal All Allies Now & Weaken Current Wave Enemies to 1 HP**\n- **Auto-Update Engine** (Dynamic IL2CPP + Symbol + ARM64 AOB Signature Resolver)\n\n---\n### Protection & Compatibility\n- **1-User Token License** (Locked to 1 device; contact Telegram **@m0hmm3d**)\n- **Supports Rootless & RootHide** (`iphoneos-arm64` & `iphoneos-arm64e`)"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "m0hammed"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.4.2"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Telegram @m0hmm3d",
+          "action": "https://t.me/m0hmm3d"
+        }
+      ]
+    }
+  ]
+}
