@@ -615,16 +615,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.nfsnolimits.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.nfsnolimits.json
 
 Package: com.hunter.nova
-Version: 1.4.3
+Version: 1.4.4
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
 Installed-Size: 868
 Depends: mobilesubstrate | ellekit
-Filename: ./debs/com.hunter.nova_1.4.3_iphoneos-arm64.deb
-Size: 238814
-MD5sum: 1d76c352e9229cffb5e9cc0b277d2d0f
-SHA1: f02205bdd2d99c13da8673ebec26a277d949f243
-SHA256: 31fd9ebded244c6cac63cc44c9c526f89ca7fb23e430a85408388e6f3bd8dff6
+Filename: ./debs/com.hunter.nova_1.4.4_iphoneos-arm64.deb
+Size: 239046
+MD5sum: fc5f7c13cddc88715ac15978ca573bb9
+SHA1: 5dd5e24cc7955fb552a1224492785608b8f94215
+SHA256: 8be0329155ca22f34de292882c968416ba60e6731fda5ddb598ccca9061b6f30
 Section: Tweaks
 Description: Silver and Blood Mod Menu by @m0hmm3d — Ally Damage Multiplier (1x-50x), High Burst Mode, Zero Energy Cost & Full Blood, Weaken Enemy Attack, Defense Multiplier, Full Ally Protection, Instant Heal & Wave Clear!
 Author: m0hammed
@@ -633,16 +633,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.nova.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.nova.json
 
 Package: com.hunter.nova
-Version: 1.4.3
+Version: 1.4.4
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
 Installed-Size: 868
 Depends: mobilesubstrate | ellekit
-Filename: ./debs/com.hunter.nova_1.4.3_iphoneos-arm64e.deb
-Size: 459084
-MD5sum: 81af46366595182929314fb2d9d511fa
-SHA1: 2fa91f80204b1c47ed1ab93f1d5444a8cf5d1504
-SHA256: bbe29413b1bf7b4b6f39d4ea6476838063cddf6447b1eddb56160b760e3c9b62
+Filename: ./debs/com.hunter.nova_1.4.4_iphoneos-arm64e.deb
+Size: 459674
+MD5sum: f1bc008a53031cbc6cfbd91d77e826b7
+SHA1: 7fe72cbabe2ffb6784c6e23653a2d0b6dd24e73f
+SHA256: 49912309f0c2fddcb571a6aa237ad0c22b82572c29d2a9b915400846b7f65e82
 Section: Tweaks
 Description: Silver and Blood Mod Menu by @m0hmm3d — Ally Damage Multiplier (1x-50x), High Burst Mode, Zero Energy Cost & Full Blood, Weaken Enemy Attack, Defense Multiplier, Full Ally Protection, Instant Heal & Wave Clear!
 Author: m0hammed
