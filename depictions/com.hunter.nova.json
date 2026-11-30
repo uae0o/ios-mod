@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ✨ Silver and Blood (v1.4.2)\nPro Glass UI Mod Menu by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Ally Damage Multiplier (1x - 50x)**\n- **High Burst Mode (50x Attack & Drop Enemy HP/DEF)**\n- **Zero Energy Cost & Full Blood Bar**\n- **Weaken Enemy Attack**\n- **Enemy Attack Scale (0.0x - 1.0x)**\n- **Ally Defense Multiplier (1x - 50x)**\n- **Full Ally Protection (Endless HP)**\n- **Heal All Allies Now**\n- **Weaken Current Wave Enemies to 1 HP**\n- **HybridCLR & StateScript Hook Diagnostics**\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "markdown": "### ✨ Silver and Blood (v1.4.3)\nPro Glass UI Mod Menu by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Ally Damage Multiplier (1x - 50x)**\n- **High Burst Mode (50x Attack & Drop Enemy HP/DEF)**\n- **Zero Energy Cost & Full Blood Bar**\n- **Weaken Enemy Attack**\n- **Enemy Attack Scale (0.0x - 1.0x)**\n- **Ally Defense Multiplier (1x - 50x)**\n- **Full Ally Protection (Endless HP)**\n- **Heal All Allies Now**\n- **Weaken Current Wave Enemies to 1 HP**\n- **HybridCLR & StateScript Hook Diagnostics**\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
           "useSpacing": true
         },
         {
@@ -37,7 +37,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.4.2"
+          "text": "1.4.3"
         },
         {
           "class": "DepictionTableTextView",
