@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ✨ Aniimo Mod Menu (v1.1.2)\nPro Glass UI Mod Menu for **Aniimo** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **God Mode** — No player or pet damage\n- **Attack Multiplier (`1x – 20x`)** — Multi-hit per attack\n- **Infinite Stamina** — Never drown or tire while sprinting, swimming, or gliding\n- **Move Speed (`1.0x – 10.0x`)** — Boost walk, run, swim, and glide speed\n- **Aniimo Vacuum** — Pull nearby wild Aniimo directly to your position\n- **Vacuum Range (`5m – 60m`)** — Adjustable pull radius in meters\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "markdown": "### ✨ Aniimo Mod Menu (v1.1.2-1)\nPro Glass UI Mod Menu for **Aniimo** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **God Mode** — No player or pet damage\n- **Attack Multiplier (`1x – 20x`)** — Multi-hit per attack\n- **Infinite Stamina** — Never drown or tire while sprinting, swimming, or gliding\n- **Move Speed (`1.0x – 10.0x`)** — Boost walk, run, swim, and glide speed\n- **Aniimo Vacuum** — Pull nearby wild Aniimo directly to your position\n- **Vacuum Range (`5m – 60m`)** — Adjustable pull radius in meters\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
           "useSpacing": true
         },
         {
@@ -37,7 +37,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.1.2"
+          "text": "1.1.2-1"
         },
         {
           "class": "DepictionTableTextView",

@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ✨ Monster Hunter Outlanders Mod Menu (v1.0.9)\nPro Glass UI Mod Menu for **Monster Hunter Outlanders** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **God Mode (No Damage)** — Blocks incoming monster attacks & zeroes damage results\n- **1-Hit Kill Monsters** — Instant monster elimination on hit\n- **Damage Multiplier (`1x – 50x`)** — Scales physical & elemental hit damage\n- **Effective ATK Boost (`1x – 20x`)** — Multiplies hunter effective attack rating\n- **Instant Part Break** — Forces instant monster part break on hit\n- **Freeze Monster HP** — Locks monster HP change during combat\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "markdown": "### ✨ Monster Hunter Outlanders Mod Menu (v1.0.9-1)\nPro Glass UI Mod Menu for **Monster Hunter Outlanders** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **God Mode (No Damage)** — Blocks incoming monster attacks & zeroes damage results\n- **1-Hit Kill Monsters** — Instant monster elimination on hit\n- **Damage Multiplier (`1x – 50x`)** — Scales physical & elemental hit damage\n- **Effective ATK Boost (`1x – 20x`)** — Multiplies hunter effective attack rating\n- **Instant Part Break** — Forces instant monster part break on hit\n- **Freeze Monster HP** — Locks monster HP change during combat\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
           "useSpacing": true
         },
         {
@@ -37,7 +37,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.9"
+          "text": "1.0.9-1"
         },
         {
           "class": "DepictionTableTextView",

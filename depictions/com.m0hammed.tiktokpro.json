@@ -1,0 +1,50 @@
+{
+  "minVersion": "0.4",
+  "tintColor": "#7C5CFF",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "Details & Features",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "8 Built-in Mod Features • by @m0hmm3d",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### ✨ TikTokPro for TikTok (v1.2.0)\nPro Glass UI Mod Menu for **TikTok** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Download Videos & Photos (No Watermark)** — Save HD videos, photo slides, and M4A audio without watermark\n- **Block All Sponsored Ads & Live Streams** — Clean For You feed with zero ads or unwanted lives\n- **Instant Video & Caption Translation** — One-tap translation button for captions & bios\n- **Auto-Scroll Feed & Clean Mode** — Hands-free auto-scroll to next video and clean UI mode\n- **Always-On Video Progress Bar** — Scrub any video with persistent progress bar\n- **Like, Comment & Follow Confirmations** — Prevent accidental double-tap likes or follows\n- **HD Profile Picture Zoom & Unrounded Counts** — Long-press avatars to save HD & view exact follower counts\n- **Face ID / Passcode App Lock** — Protect TikTok on launch with biometric lock\n\n### ✨ Free Release\n- **No Token Required**: Unlocked out of the box.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "✈️ Telegram: @m0hmm3d (Get Key / Support)",
+          "action": "https://t.me/m0hmm3d",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "m0hammed (@m0hmm3d)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.2.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Jailbreak Support",
+          "text": "Rootless (arm64) & RootHide (arm64e)"
+        }
+      ]
+    }
+  ]
+}

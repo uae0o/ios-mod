@@ -1,0 +1,50 @@
+{
+  "minVersion": "0.4",
+  "tintColor": "#7C5CFF",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "Details & Features",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "9 Built-in Mod Features • by @m0hmm3d",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### ✨ DC Worlds Collide Mod Menu (v1.1.18)\nPro Glass UI Mod Menu for **DC Worlds Collide** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Damage Multiplier (1x - 50x)** — Scales ally hero & ultimate skill damage\n- **High Burst Damage (50x)** — Maximum burst output against tough stages\n- **Zero Energy Cost (Ultimates)** — Cast hero ultimates with zero energy requirement\n- **Weaken Enemy Attack** — Scales down incoming enemy attack power\n- **Enemy Attack Scale (0.0x - 1.0x)** — Custom enemy damage reduction slider\n- **Defense Multiplier** — Boosts ally damage mitigation & shield durability\n- **Full Ally Protection (Endless HP)** — Keeps all DC squad members alive\n- **Heal All Allies Now** — Instantly restores full HP to your entire team\n- **Clear Current Wave Enemies** — Instantly clears active enemies in the current wave\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "✈️ Telegram: @m0hmm3d (Get Key / Support)",
+          "action": "https://t.me/m0hmm3d",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "m0hammed (@m0hmm3d)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.1.18"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Jailbreak Support",
+          "text": "Rootless (arm64) & RootHide (arm64e)"
+        }
+      ]
+    }
+  ]
+}

@@ -668,7 +668,7 @@
     "0x109746398": "sig:FF 03 01 D1 F4 4F 02 A9 FD 7B 03 A9 FD C3 00 91 F3 03 00 AA 29 00 40 F9 FF 7F 00 A9 68 10 C0 D2"
   },
   "com.networkcentury.xzy": {
-    "_game": "Starward-Mecha Girls / \u661f\u4e4b\u7ffc (com.networkcentury.xzy.modmenu v3.3.0)",
+    "_game": "Starward-Mecha Girls / 星之翼 (com.networkcentury.xzy.modmenu v3.3.0)",
     "0xacc9be0": "il2cpp:*::BaseObjectComponent.get_Owner/0",
     "0xacab418": "il2cpp:*::xObject.get_Id/0",
     "0xacab510": "il2cpp:*::xObject.get_PlayerId/0",
@@ -888,5 +888,60 @@
     "0x1669958": "sym:UnityFramework::_lua_gettop",
     "0x1669990": "sym:UnityFramework::_lua_settop",
     "0x166a4c8": "sym:UnityFramework::_lua_tolstring"
+  },
+  "com.com2usholdings.starsailors.ios.apple.global.normal": {
+    "_comment": "Star Sailors (com.hunter.starsailors v1.3.10)",
+    "0x26d07b4": "il2cpp:*::Sailor::CharacterCurrentInfoPC::HPDamage::1",
+    "0x26cfef8": "il2cpp:*::Sailor::CharacterCurrentInfo::LeftCoolTime::1",
+    "0x26cfda0": "il2cpp:*::Sailor::CharacterCurrentInfo::CanUseSkill::1",
+    "0x26cf05c": "il2cpp:*::Sailor::CharacterCurrentInfo::get_SP::0",
+    "0x26ceae0": "il2cpp:*::Sailor::CharacterCurrentInfo::get_IsBurst::0",
+    "0x5688b2c": "il2cpp:*::UnityEngine::Time::set_timeScale::1"
+  },
+  "com.dragonest.artifacts": {
+    "_comment": "Neo Artifacts (com.hunter.neoartifacts v1.5.0)",
+    "0x147b734": "il2cpp:*::*::BattleCalculator::CalcDamage_DamageToTarget::*",
+    "0x1497a04": "il2cpp:*::*::BattleCharacter::get_Data::0",
+    "0x170cc18": "il2cpp:*::*::BaseUnitData::IsAlly::0"
+  },
+  "com.ujoy.reso.ios": {
+    "_comment": "Resonance Solstice (com.hunter.resonancesolstice v1.7.0)",
+    "0x1b6dedc": "il2cpp:*::Battle::Unit::HandleDamage::*",
+    "0x1b641a4": "il2cpp:*::Battle::Unit::get_Side::0",
+    "0x1b63a60": "il2cpp:*::Battle::Unit::GetProperty::*",
+    "0x1b6dbb8": "il2cpp:*::Battle::Unit::CountShield::1"
+  },
+  "com.wb.dc.dcwc": {
+    "_comment": "DC Worlds Collide (com.hunter.dcworldscollide v1.1.18)",
+    "0x14d6764": "sym:UnityFramework:luaL_loadbuffer",
+    "0x14c940c": "sym:UnityFramework:lua_pcall",
+    "0x14c4968": "sym:UnityFramework:lua_gettop",
+    "0x14c4978": "sym:UnityFramework:lua_settop",
+    "0x14aebd8": "sym:UnityFramework:lua_tolstring",
+    "0x270a008": "il2cpp:*::*::LuaLooper::Update::0",
+    "0x26ec6ec": "il2cpp:*::*::LuaClient::GetMainState::0"
+  },
+  "leyi.marsactionplus": {
+    "_comment": "Marsaction 2 (com.hunter.marsaction2 v1.8.0)",
+    "0x1585920": "sym:UnityFramework:luaL_loadbufferx",
+    "0x1582b3c": "sym:UnityFramework:lua_pcallk",
+    "0x1582dc0": "sym:UnityFramework:lua_gc",
+    "0x157f980": "sym:UnityFramework:lua_gettop",
+    "0x157f99c": "sym:UnityFramework:lua_settop",
+    "0x1580a0c": "sym:UnityFramework:lua_tolstring"
+  },
+  "com.HoYoverse.Planet": {
+    "_comment": "Petit Planet (com.m0hammed.petitplanet v1.0.0)",
+    "0x9292ac": "sym:UnityFramework:luaL_loadbufferx",
+    "0x926964": "sym:UnityFramework:lua_pcallk",
+    "0x926c5c": "sym:UnityFramework:lua_gc",
+    "0x923c08": "sym:UnityFramework:lua_gettop",
+    "0x923c24": "sym:UnityFramework:lua_settop",
+    "0x924b88": "sym:UnityFramework:lua_tolstring"
+  },
+  "com.silverstarstudio.angellegion": {
+    "_comment": "Angel Legion (com.m0hammed.angellegion v1.0.0)",
+    "0x164a43c": "sym:UnityFramework:il2cpp_class_get_field_from_name",
+    "0x164acd4": "sym:UnityFramework:il2cpp_field_get_offset"
   }
 }

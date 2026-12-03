@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ✨ Stella Sora Mod Menu (v2.0.0)\nPro Glass UI Mod Menu for **Stella Sora** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Activate Pro God Preset** — Enables God Mode & 1-Hit Kill in 1 tap\n- **God Mode (Invincible)** — Maxes HP/DEF & 100% all-type damage reduction\n- **HP Multiplier (`1x – 50x`)** — Scales character Max HP & floor HP\n- **Defense Multiplier (`1x – 50x`)** — Multiplies character DEF stat\n- **1-Hit Kill Enemies** — Maxes ATK, Final DMG, Crit Rate & 100% DEF Ignore\n- **Damage Multiplier (`1x – 100x`)** — Adds Final DMG% multiplier\n- **Attack Stat Multiplier (`1x – 50x`)** — Multiplies character base ATK stat\n- **Instant Full Heal Party** — Restores active party HP to 100% max\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "markdown": "### ✨ Stella Sora Mod Menu (v2.0.0-1)\nPro Glass UI Mod Menu for **Stella Sora** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Activate Pro God Preset** — Enables God Mode & 1-Hit Kill in 1 tap\n- **God Mode (Invincible)** — Maxes HP/DEF & 100% all-type damage reduction\n- **HP Multiplier (`1x – 50x`)** — Scales character Max HP & floor HP\n- **Defense Multiplier (`1x – 50x`)** — Multiplies character DEF stat\n- **1-Hit Kill Enemies** — Maxes ATK, Final DMG, Crit Rate & 100% DEF Ignore\n- **Damage Multiplier (`1x – 100x`)** — Adds Final DMG% multiplier\n- **Attack Stat Multiplier (`1x – 50x`)** — Multiplies character base ATK stat\n- **Instant Full Heal Party** — Restores active party HP to 100% max\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
           "useSpacing": true
         },
         {
@@ -37,7 +37,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "2.0.0"
+          "text": "2.0.0-1"
         },
         {
           "class": "DepictionTableTextView",
