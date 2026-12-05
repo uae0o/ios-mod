@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ✨ ABYSSDIA Mod Menu (v2.12.2-1)\nPro Glass UI Mod Menu for **ABYSSDIA: Chain Action RPG** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Damage Multiplier (1x - 50x)** — Scales outgoing ally skill & chain attack damage\n- **Instant Burst Damage (50x)** — One-tap maximum burst multiplier against bosses & waves\n- **Always Full AP (Skills)** — Keeps ally Action Points full for instant skill casting\n- **Weaken Enemy Attack** — Reduces incoming monster & boss attack damage\n- **Enemy Attack Scale (0.0x - 1.0x)** — Fine-tune enemy outgoing damage factor\n- **Defense Multiplier (1x - 50x)** — Boosts ally physical & magical defense\n- **Full Ally Protection (Endless HP)** — Prevents ally HP from dropping to zero in combat\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "markdown": "### ✨ ABYSSDIA Mod Menu (v2.12.2-2)\nPro Glass UI Mod Menu for **ABYSSDIA: Chain Action RPG** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Damage Multiplier (1x - 50x)** — Scales outgoing ally skill & chain attack damage\n- **Instant Burst Damage (50x)** — One-tap maximum burst multiplier against bosses & waves\n- **Always Full AP (Skills)** — Keeps ally Action Points full for instant skill casting\n- **Weaken Enemy Attack** — Reduces incoming monster & boss attack damage\n- **Enemy Attack Scale (0.0x - 1.0x)** — Fine-tune enemy outgoing damage factor\n- **Defense Multiplier (1x - 50x)** — Boosts ally physical & magical defense\n- **Full Ally Protection (Endless HP)** — Prevents ally HP from dropping to zero in combat\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
           "useSpacing": true
         },
         {
@@ -37,7 +37,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "2.12.2-1"
+          "text": "2.12.2-2"
         },
         {
           "class": "DepictionTableTextView",

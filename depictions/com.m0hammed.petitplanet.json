@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ✨ Petit Planet Mod Menu (v1.0.0-1)\nPro Glass UI Mod Menu for **Petit Planet** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Pause Creature / NPC AI** — Stops creatures & insects from fleeing\n- **Scale Creature Size** — Enlarges creatures & insects for easy catching\n- **Gather Nearby Entities to Player** — Pulls nearby creatures & items directly to you\n- **Action & Chopping Speed Multiplier** — Speeds up chopping, mining & player actions\n- **Zero Cooldown & Instant Hold** — Removes action cooldowns and long-press hold timers\n- **Full Stamina & Tool Durability** — Infinite player stamina and unbreakable tools\n- **Auto-Collect Nearby Drops** — Automatically vacuums dropped materials & loot\n- **Resource & Recipe Multiplier** — Multiplies gathered resources & crafting counts\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "markdown": "### ✨ Petit Planet Mod Menu (v1.0.0-2)\nPro Glass UI Mod Menu for **Petit Planet** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Pause Creature / NPC AI** — Stops creatures & insects from fleeing\n- **Scale Creature Size** — Enlarges creatures & insects for easy catching\n- **Gather Nearby Entities to Player** — Pulls nearby creatures & items directly to you\n- **Action & Chopping Speed Multiplier** — Speeds up chopping, mining & player actions\n- **Zero Cooldown & Instant Hold** — Removes action cooldowns and long-press hold timers\n- **Full Stamina & Tool Durability** — Infinite player stamina and unbreakable tools\n- **Auto-Collect Nearby Drops** — Automatically vacuums dropped materials & loot\n- **Resource & Recipe Multiplier** — Multiplies gathered resources & crafting counts\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
           "useSpacing": true
         },
         {
@@ -37,7 +37,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.0-1"
+          "text": "1.0.0-2"
         },
         {
           "class": "DepictionTableTextView",

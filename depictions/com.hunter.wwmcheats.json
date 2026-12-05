@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ✨ Where Winds Meet Mod Menu (v1.0.29-2)\nPro Glass UI Mod Menu for **Where Winds Meet** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **God Mode** — No HP loss & `0` enemy damage received\n- **Damage Multiplier (`1x – 50x`)** — Multiply outgoing combat damage in Single mode\n- **Move Speed (`1.0x – 5.0x`)** — Smooth character movement speed multiplier in Single mode\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "markdown": "### ✨ Where Winds Meet Mod Menu (v1.0.29-3)\nPro Glass UI Mod Menu for **Where Winds Meet** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **God Mode** — No HP loss & `0` enemy damage received\n- **Damage Multiplier (`1x – 50x`)** — Multiply outgoing combat damage in Single mode\n- **Move Speed (`1.0x – 5.0x`)** — Smooth character movement speed multiplier in Single mode\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
           "useSpacing": true
         },
         {
@@ -37,7 +37,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.29-2"
+          "text": "1.0.29-3"
         },
         {
           "class": "DepictionTableTextView",

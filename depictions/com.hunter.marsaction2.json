@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ✨ Marsaction 2 Mod Menu (v1.8.0-1)\nPro Glass UI Mod Menu for **Marsaction 2: Space Homestead** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Damage Multiplier (1x - 50x)** — Multiplies hero & squad combat damage\n- **High Burst Mode** — Massive instant damage boost in combat\n- **Full Hero Energy** — Keeps hero skill energy bar full\n- **Custom Battle Speed** — Accelerates combat speed smoothly\n- **Full Ally Protection** — Protects your squad from incoming damage\n- **Weaken Enemy Damage** — Scales down enemy attack damage\n- **Pause Enemy Skills** — Freezes enemy skill execution during battle\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "markdown": "### ✨ Marsaction 2 Mod Menu (v1.8.0-2)\nPro Glass UI Mod Menu for **Marsaction 2: Space Homestead** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Damage Multiplier (1x - 50x)** — Multiplies hero & squad combat damage\n- **High Burst Mode** — Massive instant damage boost in combat\n- **Full Hero Energy** — Keeps hero skill energy bar full\n- **Custom Battle Speed** — Accelerates combat speed smoothly\n- **Full Ally Protection** — Protects your squad from incoming damage\n- **Weaken Enemy Damage** — Scales down enemy attack damage\n- **Pause Enemy Skills** — Freezes enemy skill execution during battle\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
           "useSpacing": true
         },
         {
@@ -37,7 +37,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.8.0-1"
+          "text": "1.8.0-2"
         },
         {
           "class": "DepictionTableTextView",

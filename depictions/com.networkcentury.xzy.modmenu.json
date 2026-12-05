@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ✨ Starward Mod Menu (v3.3.0-2)\nPro Glass UI Mod Menu for **Starward** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **One-Hit Kill** — Instantly eliminates any hit enemy\n- **Damage Multiplier (`1x – 50x`)** — Multiplies all outgoing damage dealt to enemies\n- **Max Outgoing Damage Ratio** — Boosts outgoing damage curve ratio\n- **God Mode (Invincible)** — Blocks all incoming damage & death triggers\n- **Auto Lock Full HP** — Locks player HP to Max HP\n- **Infinite Shield Absorb** — Player shield never loses absorb capacity\n- **Dumb Enemies (Freeze AI)** — Freezes enemy AI movement & attacks\n- **Bypass Enemy Shields** — Ignores enemy shield hit absorption\n- **Freeze Enemy HP (Combo Practice)** — Enemies take `0` damage for combo practice\n- **Unlimited Ammo & Ex Skills** — Prevents ammo consumption & auto-refills skills\n- **Infinite Boost / Flight Gauge** — Locks flight & dash gauge to maximum\n- **Game Speed Multiplier (`1.0x – 5.0x`)** — Accelerates gameplay time scale\n- **Target Frame Rate (`30 – 120 FPS`)** — Unlocks maximum rendering FPS\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "markdown": "### ✨ Starward Mod Menu (v3.3.0-3)\nPro Glass UI Mod Menu for **Starward** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **One-Hit Kill** — Instantly eliminates any hit enemy\n- **Damage Multiplier (`1x – 50x`)** — Multiplies all outgoing damage dealt to enemies\n- **Max Outgoing Damage Ratio** — Boosts outgoing damage curve ratio\n- **God Mode (Invincible)** — Blocks all incoming damage & death triggers\n- **Auto Lock Full HP** — Locks player HP to Max HP\n- **Infinite Shield Absorb** — Player shield never loses absorb capacity\n- **Dumb Enemies (Freeze AI)** — Freezes enemy AI movement & attacks\n- **Bypass Enemy Shields** — Ignores enemy shield hit absorption\n- **Freeze Enemy HP (Combo Practice)** — Enemies take `0` damage for combo practice\n- **Unlimited Ammo & Ex Skills** — Prevents ammo consumption & auto-refills skills\n- **Infinite Boost / Flight Gauge** — Locks flight & dash gauge to maximum\n- **Game Speed Multiplier (`1.0x – 5.0x`)** — Accelerates gameplay time scale\n- **Target Frame Rate (`30 – 120 FPS`)** — Unlocks maximum rendering FPS\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
           "useSpacing": true
         },
         {
@@ -37,7 +37,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "3.3.0-2"
+          "text": "3.3.0-3"
         },
         {
           "class": "DepictionTableTextView",
