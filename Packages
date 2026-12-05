@@ -1,14 +1,14 @@
 Package: com.hunter.abyssdia
-Version: 2.12.2
+Version: 2.12.2-1
 Architecture: iphoneos-arm64
 Maintainer: m0hammed <https://t.me/m0hmm3d>
 Installed-Size: 532
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.hunter.abyssdia_2.12.2_iphoneos-arm64.deb
-Size: 114004
-MD5sum: c3bab85f0b36eb5fec2be8ae839e8bf4
-SHA1: 5eaf73142588023b6f6ade6972d17168d8476c44
-SHA256: 6c6b50c6b832755b59f97bbb96d51a4cc018c2e4740cd9c0b9794856a1005e20
+Filename: ./debs/com.hunter.abyssdia_2.12.2-1_iphoneos-arm64.deb
+Size: 120820
+MD5sum: f64595366b6d0ba30bbee9349a5b1209
+SHA1: 1715c61b2b15ed5462ca05f86b5d2d66d3815379
+SHA256: 927fb9069ea8a5ba2ad940719928c2cd50518927caf362d2ce8df76a57398e55
 Section: Tweaks
 Description: Features: Damage Multiplier (1x-50x), Instant Burst Damage (50x), Always Full AP (Skills), Weaken Enemy Attack, Defense Multiplier, Full Ally Protection (Endless HP) | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -17,16 +17,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.abyssdia.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.abyssdia.json
 
 Package: com.hunter.abyssdia
-Version: 2.12.2
+Version: 2.12.2-1
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed <https://t.me/m0hmm3d>
 Installed-Size: 532
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.hunter.abyssdia_2.12.2_iphoneos-arm64e.deb
-Size: 209496
-MD5sum: 7153f434f1f301359ba8d015dc04a116
-SHA1: 3a14acf09b1f52887719cf9ca5c033b43a9fd2fb
-SHA256: b6cb1416684ee736b33696ea6710d39c8467fcae282a598b1828c0d7479a3831
+Filename: ./debs/com.hunter.abyssdia_2.12.2-1_iphoneos-arm64e.deb
+Size: 224518
+MD5sum: 137c6de9d731c21d407c831eb1be9cfe
+SHA1: 29dedf80e91905e3fd4c1268a354352ea51510bf
+SHA256: 08c5624ff2c5a9be551f427100f55340d9e64e51a37ba46927017c7b84e00a59
 Section: Tweaks
 Description: Features: Damage Multiplier (1x-50x), Instant Burst Damage (50x), Always Full AP (Skills), Weaken Enemy Attack, Defense Multiplier, Full Ally Protection (Endless HP) | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -35,16 +35,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.abyssdia.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.abyssdia.json
 
 Package: com.hunter.acecraft
-Version: 1.3.139-1
+Version: 1.3.139-2
 Architecture: iphoneos-arm64
 Maintainer: Hunter
-Installed-Size: 612
+Installed-Size: 648
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.acecraft_1.3.139-1_iphoneos-arm64.deb
-Size: 141962
-MD5sum: 51ffe7b24b49b4ad7fe5c0c5f62cd677
-SHA1: 014d607f3f0d8bd44bb53afcf339370bf85fb324
-SHA256: 2bc9b66a8b183228eb917b50fa6d33454fc34698d3650ac11db8e30ec07de9e2
+Filename: ./debs/com.hunter.acecraft_1.3.139-2_iphoneos-arm64.deb
+Size: 149246
+MD5sum: f4521448d08b4dc88f60093126d98f12
+SHA1: 4fd8219ece088e62cc4a1aebbb3a57e074582a9e
+SHA256: 0c26a7770b2affbed3199bcca4cae44de9ccb1f7f5dbac7446c269db17b125e0
 Section: Tweaks
 Description: Features: God Mode (Invincible), Max Defense (999K DEF), Full Heal Player Now, Damage Multiplier, Flat Bonus ATK, 1-Hit Kill (1 HP Enemies), Enemy Spawn HP Scale, Zero Enemy Defense (0 DEF) (+more) | Telegram: @m0hmm3d
 Author: Hunter
@@ -53,16 +53,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.acecraft.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.acecraft.json
 
 Package: com.hunter.acecraft
-Version: 1.3.139-1
+Version: 1.3.139-2
 Architecture: iphoneos-arm64e
 Maintainer: Hunter
-Installed-Size: 612
+Installed-Size: 648
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.acecraft_1.3.139-1_iphoneos-arm64e.deb
-Size: 265534
-MD5sum: c6c69ed731911aaf8dc129eb72de28e0
-SHA1: 2b2b86eb480c2f470f6672846adff6fcca616cc0
-SHA256: 00f079f54aab16d2549a37891c76a52edc9fac8fd264ad79b2691b8f8caa9ee9
+Filename: ./debs/com.hunter.acecraft_1.3.139-2_iphoneos-arm64e.deb
+Size: 278486
+MD5sum: 62f6d57dd04e964245557846aae9684f
+SHA1: aa1711e5321c0b690cca8d6d87a15d4bbd2bd11d
+SHA256: bc224f7298a18f8fe128c479dbda35842741c31cc3a64efdd65dcdc2e9b261c2
 Section: Tweaks
 Description: Features: God Mode (Invincible), Max Defense (999K DEF), Full Heal Player Now, Damage Multiplier, Flat Bonus ATK, 1-Hit Kill (1 HP Enemies), Enemy Spawn HP Scale, Zero Enemy Defense (0 DEF) (+more) | Telegram: @m0hmm3d
 Author: Hunter
@@ -71,16 +71,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.acecraft.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.acecraft.json
 
 Package: com.hunter.aethergazer
-Version: 5.0.0-1
+Version: 5.0.0-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed (@m0hmm3d)
-Installed-Size: 564
+Installed-Size: 612
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.aethergazer_5.0.0-1_iphoneos-arm64.deb
-Size: 134370
-MD5sum: fd3bed167e7cb098c6065011985b0a79
-SHA1: ca30b08c17df69a29a8aefe8f1b91924b6158d7c
-SHA256: adfcb750f4bda8bcf203e9d88a612fbada5c1bfb1b15d763ec8b1f6b4cb152c0
+Filename: ./debs/com.hunter.aethergazer_5.0.0-2_iphoneos-arm64.deb
+Size: 140772
+MD5sum: 368368cb01a12a49c4ef6b50ab5a09c3
+SHA1: 0a0de43d604af237b9544b259afa03ec91e50400
+SHA256: 1108f440bba4e0f603c20be2c88e634aa72cd4fbf157dd374d3e1703d65f7f63
 Section: Tweaks
 Description: Features: God Mode (Invincible), Heal on Hit, Super Armor (Unflinching), One-Hit Kill (OHK), Enable Damage Multiplier, Damage Multiplier, Infinite Dodge / Zero Avoid CD, Infinite Skill Energy / Power (+5 more) | Telegram: @m0hmm3d
 Author: m0hammed (@m0hmm3d)
@@ -89,16 +89,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.aethergazer.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.aethergazer.json
 
 Package: com.hunter.aethergazer
-Version: 5.0.0-1
+Version: 5.0.0-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed (@m0hmm3d)
-Installed-Size: 564
+Installed-Size: 612
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.aethergazer_5.0.0-1_iphoneos-arm64e.deb
-Size: 250782
-MD5sum: 5f58dc7b6d1fd4364dc6dbed21786872
-SHA1: 04969a8aaf37c3701f9789c9cbf7b27f33e221a1
-SHA256: b9ca202656acd8fb8427bb93af6ba2e56ca847f639b7b175fb7ea2cc33a1d794
+Filename: ./debs/com.hunter.aethergazer_5.0.0-2_iphoneos-arm64e.deb
+Size: 262444
+MD5sum: fc9b13bfc7251caacdb8b87a2bf56e68
+SHA1: d979d992b30b10ebfdfe9427892aa257f90b43bb
+SHA256: e52e11acb09f96d4e2c883db10feb3ae95e809c147b29505ef3337a04532f608
 Section: Tweaks
 Description: Features: God Mode (Invincible), Heal on Hit, Super Armor (Unflinching), One-Hit Kill (OHK), Enable Damage Multiplier, Damage Multiplier, Infinite Dodge / Zero Avoid CD, Infinite Skill Energy / Power (+5 more) | Telegram: @m0hmm3d
 Author: m0hammed (@m0hmm3d)
@@ -107,16 +107,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.aethergazer.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.aethergazer.json
 
 Package: com.hunter.aniimocheats
-Version: 1.1.2-1
+Version: 1.1.2-2
 Architecture: iphoneos-arm64
 Maintainer: Hunter <https://t.me/k_770>
-Installed-Size: 628
+Installed-Size: 644
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.aniimocheats_1.1.2-1_iphoneos-arm64.deb
-Size: 168662
-MD5sum: b4746f77e636634109295b6f021f1d20
-SHA1: 41692d5662e666deae455642ce306e10e7293a10
-SHA256: 76bb9d70b310c00cb6da44a8d5ca6d63f7cc35f9e6a291f52379b7228e3b5d81
+Filename: ./debs/com.hunter.aniimocheats_1.1.2-2_iphoneos-arm64.deb
+Size: 175834
+MD5sum: 3bcb480b2de53baf68c40a80604791fb
+SHA1: fb7cf71d3d1a2b39d84098a0c9a9144b28bb9b68
+SHA256: 2da8659747d1e084697888329ecdb85309c050153a55968ff69589bcb21e2c61
 Section: Tweaks
 Description: Features: God Mode (No Player/Pet Damage), Attack Multiplier (1x-20x), Infinite Stamina, Move Speed Multiplier (1x-10x), Aniimo Vacuum, Vacuum Range (5m-60m) | Telegram: @m0hmm3d
 Author: Hunter <https://t.me/k_770>
@@ -126,16 +126,16 @@ Sileodepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.aniimochea
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.aniimocheats.json
 
 Package: com.hunter.aniimocheats
-Version: 1.1.2-1
+Version: 1.1.2-2
 Architecture: iphoneos-arm64e
 Maintainer: Hunter <https://t.me/k_770>
-Installed-Size: 628
+Installed-Size: 644
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.aniimocheats_1.1.2-1_iphoneos-arm64e.deb
-Size: 319630
-MD5sum: 0776fabf68a407df574fb9f77bf3c94c
-SHA1: a37d88aa6759c259d84d6e6d78c9ee43092ce075
-SHA256: c28c97dac32f4bd4f2fd79e38fd863a538d5429b74c07f3c0d2b920c4a56a3e3
+Filename: ./debs/com.hunter.aniimocheats_1.1.2-2_iphoneos-arm64e.deb
+Size: 329318
+MD5sum: cdfb23c2e012c3af2f11853f3b4359c9
+SHA1: 1a5f67ed84d5b7493a14da512ac086e239c923e8
+SHA256: e2eb9146dc190f01171e318966aaa22659ad6960f4f07b5f8d78be3c53108b3b
 Section: Tweaks
 Description: Features: God Mode (No Player/Pet Damage), Attack Multiplier (1x-20x), Infinite Stamina, Move Speed Multiplier (1x-10x), Aniimo Vacuum, Vacuum Range (5m-60m) | Telegram: @m0hmm3d
 Author: Hunter <https://t.me/k_770>
@@ -145,16 +145,16 @@ Sileodepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.aniimochea
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.aniimocheats.json
 
 Package: com.hunter.basebss
-Version: 35.4.9-1
+Version: 35.4.9-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
-Installed-Size: 596
+Installed-Size: 644
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.basebss_35.4.9-1_iphoneos-arm64.deb
-Size: 146470
-MD5sum: 17f2ee72e4369388b50d3ab7d0f7ef05
-SHA1: d903add81e9f8aad06a28bb4e1c00a6e5aaf662b
-SHA256: 3a2eee3e751ffb996bc2780540f17bfccdea92e05feaa686f8e7d897cbba07c0
+Filename: ./debs/com.hunter.basebss_35.4.9-2_iphoneos-arm64.deb
+Size: 153342
+MD5sum: 8ac814454a852d57282d9af5562e8d92
+SHA1: 15813d0bd36d7de1e948977e915d50eb23c82f53
+SHA256: ef23c12a0c61868acbc56c7293b33264a80220b38004cebbec7948dbdf6c3fda
 Section: Tweaks
 Description: Features: Boost Ally Primary Stats, Primary Stat Multiplier, Boost Ally Secondary Stats, Secondary Stat Multiplier, Max Ally Condition (Best Condition), Infinite MyLeague Skill Points (9,999 SP), 100% Training Success (Never Fail), 0 Stamina Cost Training (+15 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -163,16 +163,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.basebss.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.basebss.json
 
 Package: com.hunter.basebss
-Version: 35.4.9-1
+Version: 35.4.9-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
-Installed-Size: 596
+Installed-Size: 644
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.basebss_35.4.9-1_iphoneos-arm64e.deb
-Size: 274856
-MD5sum: b5b93377d6b63a1e8d7981c956124792
-SHA1: cc5bc394dfac261babc251e732aaf8b18f93363c
-SHA256: 5b7c6fa6699087bccdff146fa5376277efef194b79363ccca1db2164542b82de
+Filename: ./debs/com.hunter.basebss_35.4.9-2_iphoneos-arm64e.deb
+Size: 286012
+MD5sum: a1bc6c193a8a855a1b7b79fe4a859b1e
+SHA1: ed0e1a162fa2062156961e412022bab167803535
+SHA256: f6688a9af4c9486ff11849b2cd1a43e2b68c3b3a9e4416204b9a3b0694883b5c
 Section: Tweaks
 Description: Features: Boost Ally Primary Stats, Primary Stat Multiplier, Boost Ally Secondary Stats, Secondary Stat Multiplier, Max Ally Condition (Best Condition), Infinite MyLeague Skill Points (9,999 SP), 100% Training Success (Never Fail), 0 Stamina Cost Training (+15 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -181,16 +181,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.basebss.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.basebss.json
 
 Package: com.hunter.dcworldscollide
-Version: 1.1.18
+Version: 1.1.18-1
 Architecture: iphoneos-arm64
 Maintainer: m0hammed <https://t.me/m0hmm3d>
-Installed-Size: 548
+Installed-Size: 580
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.hunter.dcworldscollide_1.1.18_iphoneos-arm64.deb
-Size: 121964
-MD5sum: 5d500e615b47be2406c9ea2ceb572f93
-SHA1: e744d6392785fe4a6ec9bd470079f47d645060bd
-SHA256: 4087c8d677d947200fa3e329bc0324283c3a1ce448758c483a12e06db6576f43
+Filename: ./debs/com.hunter.dcworldscollide_1.1.18-1_iphoneos-arm64.deb
+Size: 129322
+MD5sum: f75a2f7c777f55b65fbb0f3060f2fe6c
+SHA1: 056c80473d08465ef83b1d5e7d8441472a962c2e
+SHA256: b441372c29c39888a8b9c817379f9dfd1eda244d930ee2e9998fb58184d0d333
 Section: Tweaks
 Description: Features: Damage Multiplier (1x-50x), High Burst Damage (50x), Zero Energy Cost (Ultimates), Weaken Enemy Attack, Defense Multiplier, Full Ally Protection, Heal All Allies, Clear Current Wave | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -199,16 +199,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.dcworldscollide.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.dcworldscollide.json
 
 Package: com.hunter.dcworldscollide
-Version: 1.1.18
+Version: 1.1.18-1
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed <https://t.me/m0hmm3d>
-Installed-Size: 548
+Installed-Size: 580
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.hunter.dcworldscollide_1.1.18_iphoneos-arm64e.deb
-Size: 223598
-MD5sum: c8be6bba84cf7b17f3065db61aca02ae
-SHA1: f38e70b295cef34a272b6e1b74a8dc40f91b7f33
-SHA256: 6f7ca3092981e9bf38a4b59101364ff82f7122a390056e8bfb4cfc7242c4d13b
+Filename: ./debs/com.hunter.dcworldscollide_1.1.18-1_iphoneos-arm64e.deb
+Size: 234640
+MD5sum: cf5e226a21368117eb10fdfd77588016
+SHA1: 66d7a94b998be84d9a16e2415586237a0bebaa19
+SHA256: c13b01e666a0e70e97f3612efb33a5fc15b0d2a180ffb802c69d8939a3e49cd4
 Section: Tweaks
 Description: Features: Damage Multiplier (1x-50x), High Burst Damage (50x), Zero Energy Cost (Ultimates), Weaken Enemy Attack, Defense Multiplier, Full Ally Protection, Heal All Allies, Clear Current Wave | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -217,16 +217,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.dcworldscollide.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.dcworldscollide.json
 
 Package: com.hunter.earth
-Version: 2.0.6-1
+Version: 2.0.6-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
-Installed-Size: 308
+Installed-Size: 312
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.earth_2.0.6-1_iphoneos-arm64.deb
-Size: 110884
-MD5sum: 8741223395fff072203d69edad3bd981
-SHA1: 51e0da7850a42ea830963c52fbdfaeb886d7b1fd
-SHA256: 00c73fbdce1fa063e254d4e670c88ed3c300e4d86b51dce18bf10002471079f5
+Filename: ./debs/com.hunter.earth_2.0.6-2_iphoneos-arm64.deb
+Size: 115566
+MD5sum: 4631579ad0827132386b68020854a685
+SHA1: 159aba932a14c60b4c33c27d1e9b8174951e15bc
+SHA256: 988fa0bbdae536bace1476d7d24cee41862b5ac44288de914fb89d2ee341535b
 Section: Tweaks
 Description: Features: Activate Pro God Preset, God Mode (Invincible), Defense Multiplier, 1-Hit Kill Enemies, Damage Multiplier, Attack Stat Multiplier, No Skill Cooldowns, Infinite SP / Energy (+7 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -235,16 +235,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.earth.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.earth.json
 
 Package: com.hunter.earth
-Version: 2.0.6-1
+Version: 2.0.6-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
-Installed-Size: 308
+Installed-Size: 312
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.earth_2.0.6-1_iphoneos-arm64e.deb
-Size: 134582
-MD5sum: 070db25d8c482247a302f1634dc2430a
-SHA1: bef99bd1560fa5abb83f43eccbf9b808127ac6e3
-SHA256: e9d4185345ecf2b15a1668ad0ca14e872fbde991237d45440cfd664407ed5c20
+Filename: ./debs/com.hunter.earth_2.0.6-2_iphoneos-arm64e.deb
+Size: 140998
+MD5sum: 8ef99dc49a774e7696f1836121dd4ab8
+SHA1: e78d6717caac6efe68327e957ce10cf138cf8263
+SHA256: a4629dcccff5bf784d4eec711064a187c655518b00c833b9555fc1d3ffc04eb7
 Section: Tweaks
 Description: Features: Activate Pro God Preset, God Mode (Invincible), Defense Multiplier, 1-Hit Kill Enemies, Damage Multiplier, Attack Stat Multiplier, No Skill Cooldowns, Infinite SP / Energy (+7 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -253,16 +253,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.earth.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.earth.json
 
 Package: com.hunter.eminence
-Version: 5.1.0-1
+Version: 5.1.0-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed (@m0hmm3d)
-Installed-Size: 276
+Installed-Size: 296
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.eminence_5.1.0-1_iphoneos-arm64.deb
-Size: 97464
-MD5sum: 2cc960064370aa8f68b18f09dff777ee
-SHA1: 8bf478eea886f5697f9b2c4595196b4515276fdb
-SHA256: 53ab701a11f305e5146c4f67eac5835cbebd1e28524f04b59c4c1ebd86361959
+Filename: ./debs/com.hunter.eminence_5.1.0-2_iphoneos-arm64.deb
+Size: 102358
+MD5sum: 89bd19afc370512ea80eb9eb3746b8a2
+SHA1: 092d77d128179973c8c1c8abe6035b02a3b47e1f
+SHA256: e02792fc248c3d9cddd183d1962e17c95de42e743df91f6d81824587691afbf4
 Section: Tweaks
 Description: Features: God Mode (Invincible), Always Full HP, Enable Defense Multiplier, Defense Multiplier (1x - 100x), One-Hit Kill (OHK), Enable Damage Multiplier, Damage Multiplier (1x - 100x), Zero Enemy Defense (0 DEF) (+6 more) | Telegram: @m0hmm3d
 Author: m0hammed (@m0hmm3d)
@@ -271,16 +271,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.eminence.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.eminence.json
 
 Package: com.hunter.eminence
-Version: 5.1.0-1
+Version: 5.1.0-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed (@m0hmm3d)
-Installed-Size: 276
+Installed-Size: 296
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.eminence_5.1.0-1_iphoneos-arm64e.deb
-Size: 121640
-MD5sum: 48cab3d6adbc85c317127fa326cc156d
-SHA1: 212a38f30e50682cd95280d6f0d0b584ebaf8f7c
-SHA256: acbcc41f78a619ae6191365cb0d3cb71390b969343fb09a9ac8679b36f9dd8c0
+Filename: ./debs/com.hunter.eminence_5.1.0-2_iphoneos-arm64e.deb
+Size: 128038
+MD5sum: ab07f0d6ff795ca134d345afab99094a
+SHA1: 79a2d45f7c0eb93e5ab99255a6fb3a6ec74cf2ea
+SHA256: 89efb7921c330be26c42982cd7f106db55ae63e793243cf4db5df19135e08ba0
 Section: Tweaks
 Description: Features: God Mode (Invincible), Always Full HP, Enable Defense Multiplier, Defense Multiplier (1x - 100x), One-Hit Kill (OHK), Enable Damage Multiplier, Damage Multiplier (1x - 100x), Zero Enemy Defense (0 DEF) (+6 more) | Telegram: @m0hmm3d
 Author: m0hammed (@m0hmm3d)
@@ -289,16 +289,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.eminence.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.eminence.json
 
 Package: com.hunter.fishdom
-Version: 10.2.1-1
+Version: 10.2.1-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
-Installed-Size: 564
+Installed-Size: 596
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.fishdom_10.2.1-1_iphoneos-arm64.deb
-Size: 129756
-MD5sum: bf1b2cc8a8459c5170f4cdc1f49a0b96
-SHA1: e7069b52f11e2f0f69f9b21c8bb32fa41ee3bc62
-SHA256: 7b457332ca141a3b584217a3c19e94313dfca8e57f9149f8e248d99e86419b84
+Filename: ./debs/com.hunter.fishdom_10.2.1-2_iphoneos-arm64.deb
+Size: 136288
+MD5sum: 45681aa9739d17cab6eddf6d60087b11
+SHA1: aa1f6ce4d5973d5ec7f23550827d6964046e1659
+SHA256: e8fd904b73c9e5a53dc09e4e3edf9672d4698d949778f210edd0c4552aa76199
 Section: Tweaks
 Description: Features: Freeze Moves (Never Decrease), Moves Increase When Used (+1 Per Move), Override Level Starting Moves, Custom Starting Moves, Add +10 Moves Now, Set Moves to 99 Now, Free Store & Boosters (0 Cost), Bypass CanBuy Checks (Always Afford) (+12 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -307,16 +307,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.fishdom.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.fishdom.json
 
 Package: com.hunter.fishdom
-Version: 10.2.1-1
+Version: 10.2.1-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
-Installed-Size: 564
+Installed-Size: 596
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.fishdom_10.2.1-1_iphoneos-arm64e.deb
-Size: 240162
-MD5sum: ebb06df61037f03da50c4d219a529a68
-SHA1: 33e27b7430a7234a1b019f112251c806d890d84c
-SHA256: c2bf65abbf36273e3bda6d778cb432c0e786d80a586a46005f6fb014656c0912
+Filename: ./debs/com.hunter.fishdom_10.2.1-2_iphoneos-arm64e.deb
+Size: 253942
+MD5sum: 0e297ff080f23f1cf722b77fd59290a1
+SHA1: 213e5844aaf45eac94bf268db80813358809a856
+SHA256: 651a980c25d29ad1cb0e11079d676f0c2e4766b41a5d206daccfecb9ad29f492
 Section: Tweaks
 Description: Features: Freeze Moves (Never Decrease), Moves Increase When Used (+1 Per Move), Override Level Starting Moves, Custom Starting Moves, Add +10 Moves Now, Set Moves to 99 Now, Free Store & Boosters (0 Cost), Bypass CanBuy Checks (Always Afford) (+12 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -325,16 +325,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.fishdom.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.fishdom.json
 
 Package: com.hunter.gameofthrones
-Version: 1.5.10-1
+Version: 1.5.10-2
 Architecture: iphoneos-arm64
 Maintainer: hunter
-Installed-Size: 564
+Installed-Size: 580
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.gameofthrones_1.5.10-1_iphoneos-arm64.deb
-Size: 123950
-MD5sum: ea228b2f0ebb4dd2e96cbaab77ab1347
-SHA1: 6594c550bb92628b40e0f0bc0f3483a8ba21f940
-SHA256: 4e74acdb0667cf3c1c4c95453f6725581d7014a2db1f7b4026ade433bc283b4d
+Filename: ./debs/com.hunter.gameofthrones_1.5.10-2_iphoneos-arm64.deb
+Size: 130568
+MD5sum: 4efb406de4b855303b65fd026cd7a5f8
+SHA1: 8b7670df0adf1cc320b03e46b612100f3388eb21
+SHA256: 8cf09476905cd8a8fa2e94ee337a77c940f7be66e03ef8efbea80e8398efd5c4
 Section: Tweaks
 Description: Features: Player Speed Boost, Move Speed Multiplier, Infinite Sprint / Stamina, Attack Speed Boost, Attack Speed Multiplier, Fast / Instant Skill Cast, Global Game Speed (Time Dilation), God Mode (Invincible) (+19 more) | Telegram: @m0hmm3d
 Author: hunter
@@ -343,16 +343,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.gameofthrones.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.gameofthrones.json
 
 Package: com.hunter.gameofthrones
-Version: 1.5.10-1
+Version: 1.5.10-2
 Architecture: iphoneos-arm64e
 Maintainer: hunter
-Installed-Size: 564
+Installed-Size: 580
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.gameofthrones_1.5.10-1_iphoneos-arm64e.deb
-Size: 231872
-MD5sum: f81824d2aaee2702451a72ccfc93a396
-SHA1: ec431bce0c9092929f920d134c6bc3820961df3e
-SHA256: a3787b1b5a0c12ca11f1721ff145aebf75aab2a455c7b3a81ec9618340320d45
+Filename: ./debs/com.hunter.gameofthrones_1.5.10-2_iphoneos-arm64e.deb
+Size: 242170
+MD5sum: a75e9cbb0b6e58fa960914b4228ac726
+SHA1: 95ca4b106d11ffa04ba316f79d7e4fa035a7be51
+SHA256: aa95b0067ef9600e3dc0ef86a9c4f8be0a2bba136477b2ae8d63ef299962ac01
 Section: Tweaks
 Description: Features: Player Speed Boost, Move Speed Multiplier, Infinite Sprint / Stamina, Attack Speed Boost, Attack Speed Multiplier, Fast / Instant Skill Cast, Global Game Speed (Time Dilation), God Mode (Invincible) (+19 more) | Telegram: @m0hmm3d
 Author: hunter
@@ -361,16 +361,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.gameofthrones.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.gameofthrones.json
 
 Package: com.hunter.grandchase
-Version: 2.9.4-1
+Version: 2.9.4-2
 Architecture: iphoneos-arm64
 Maintainer: Hunter <https://t.me/k_770>
-Installed-Size: 532
+Installed-Size: 548
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.grandchase_2.9.4-1_iphoneos-arm64.deb
-Size: 117064
-MD5sum: 8fa120c411903e6c393e7e92a9356380
-SHA1: 739cf0f29c8c8cbb9acdcdd23ddc6a78abd6609c
-SHA256: f4b0a9487405f59030b6e7a02fd1f5d6db14b84ae8be8211282aec17811ff908
+Filename: ./debs/com.hunter.grandchase_2.9.4-2_iphoneos-arm64.deb
+Size: 122870
+MD5sum: 741154758aba0d9d607dd2f869d07bfa
+SHA1: a41108a7783d1b7d84a149e9f6f961b39ef1e757
+SHA256: eff457c9bb1fa7f6015dfeda22a25ab808ece7d5f0ed9e046d9935f554413bd8
 Section: Tweaks
 Description: Features: God Mode, One-Hit Kill (999M Damage), Damage Multiplier (1x-100x), Enemy Damage Multiplier (0x-2x), Player Max HP Multiplier (1x-50x), Player ATK Multiplier (1x-50x), Player DEF Multiplier (1x-50x), Enemy Max HP & DEF Weakening | Telegram: @m0hmm3d
 Author: Hunter <https://t.me/k_770>
@@ -380,16 +380,16 @@ Sileodepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.grandchase
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.grandchase.json
 
 Package: com.hunter.grandchase
-Version: 2.9.4-1
+Version: 2.9.4-2
 Architecture: iphoneos-arm64e
 Maintainer: Hunter <https://t.me/k_770>
-Installed-Size: 532
+Installed-Size: 548
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.grandchase_2.9.4-1_iphoneos-arm64e.deb
-Size: 217186
-MD5sum: 4041184b7696eeff0457b203e7c6e07c
-SHA1: e18183c5b25daf5a72606ce018e64262ac5b9a2a
-SHA256: a23281be00d9948138e886290491fb6c9b8325340f79878de405bf540575e393
+Filename: ./debs/com.hunter.grandchase_2.9.4-2_iphoneos-arm64e.deb
+Size: 228538
+MD5sum: 494ad6b52fa32d808fb021f249a336e7
+SHA1: db63704d986f318cea353374058af063ac89ef85
+SHA256: 69dabf2a7dcca8d16179d1d8ebc2c5fbeae2ccbd7e1802a42b8c046872cd293a
 Section: Tweaks
 Description: Features: God Mode, One-Hit Kill (999M Damage), Damage Multiplier (1x-100x), Enemy Damage Multiplier (0x-2x), Player Max HP Multiplier (1x-50x), Player ATK Multiplier (1x-50x), Player DEF Multiplier (1x-50x), Enemy Max HP & DEF Weakening | Telegram: @m0hmm3d
 Author: Hunter <https://t.me/k_770>
@@ -399,16 +399,16 @@ Sileodepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.grandchase
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.grandchase.json
 
 Package: com.hunter.higaneruthyllcheats
-Version: 1.4.0-1
+Version: 1.4.0-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed (@m0hmm3d)
-Installed-Size: 292
+Installed-Size: 296
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.higaneruthyllcheats_1.4.0-1_iphoneos-arm64.deb
-Size: 108032
-MD5sum: b7e02659593ed6b0b30953d5b49b247c
-SHA1: 5e68454299109719901c10f303e7b62b86b8f445
-SHA256: 7e4bae669d2b3e85360eab67b57b84277bc0dbe3965c2235c244581e957d837e
+Filename: ./debs/com.hunter.higaneruthyllcheats_1.4.0-2_iphoneos-arm64.deb
+Size: 112682
+MD5sum: 561f23a504e369709ffbef8a68c45217
+SHA1: 310b2de6508a52c3f40ac1e24060173654811138
+SHA256: b28de0a5075f461a3c9ecc5efe47e9f6242ab8b051638cde435dc3c51605e658
 Section: Tweaks
 Description: Features: Enable Damage Multiplier, Damage Multiplier (1x - 100x), Enable Defense Multiplier, Defense Multiplier (1x - 100x), Auto Player / Camp Detection, Check Active Hooks & Player Link | Telegram: @m0hmm3d
 Author: m0hammed (@m0hmm3d)
@@ -417,16 +417,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.higaneruthyllcheats.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.higaneruthyllcheats.json
 
 Package: com.hunter.higaneruthyllcheats
-Version: 1.4.0-1
+Version: 1.4.0-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed (@m0hmm3d)
-Installed-Size: 292
+Installed-Size: 296
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.higaneruthyllcheats_1.4.0-1_iphoneos-arm64e.deb
-Size: 130858
-MD5sum: 4da3b199046cf1ab1a35d04e74e30d90
-SHA1: bc6375c184a1abb9601becfd521b11d6e08c6426
-SHA256: 0df6692ded60bfcd564230a3766bcb06c79f67462bbaf5822f0b8a718bbb8a43
+Filename: ./debs/com.hunter.higaneruthyllcheats_1.4.0-2_iphoneos-arm64e.deb
+Size: 137592
+MD5sum: eb0f3eab56b9c50479fcd93ca73cb1df
+SHA1: 74f0f2ce8070fcbae46b29b7471570e31101d2a1
+SHA256: e898f06c7a56e7d458cbd98f8600ee960be3c16e45be0151678c62c563c35d3a
 Section: Tweaks
 Description: Features: Enable Damage Multiplier, Damage Multiplier (1x - 100x), Enable Defense Multiplier, Defense Multiplier (1x - 100x), Auto Player / Camp Detection, Check Active Hooks & Player Link | Telegram: @m0hmm3d
 Author: m0hammed (@m0hmm3d)
@@ -435,16 +435,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.higaneruthyllcheats.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.higaneruthyllcheats.json
 
 Package: com.hunter.kritikacheats
-Version: 5.32.1-1
+Version: 5.32.1-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed (@m0hmm3d)
-Installed-Size: 292
+Installed-Size: 296
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.kritikacheats_5.32.1-1_iphoneos-arm64.deb
-Size: 109524
-MD5sum: 2407abc5018cb43e4033976d4bfd4b1f
-SHA1: 56eb82052febd667c3f42f21c944c581a960f095
-SHA256: 914393babd3bd1189686604264b924661d3680d95a99fae10b104276ea8f376b
+Filename: ./debs/com.hunter.kritikacheats_5.32.1-2_iphoneos-arm64.deb
+Size: 113740
+MD5sum: 9054628202b153f93457a1eea7d0f560
+SHA1: d09e7f6ac2de819da76929f41c39addac93ce204
+SHA256: 68da47ae3d3aaa49221616ece82b533036ed3b96fc8d1df762fd62d41851599e
 Section: Tweaks
 Description: Features: God Mode & 0 Cooldown (Player Only), Unlimited Energy / Stamina & 0 Ability Cost, One-Hit Kill Enemies, Damage & Reward Multiplier (1x - 100x), High Attack & Crit Stat Boost | Telegram: @m0hmm3d
 Author: m0hammed (@m0hmm3d)
@@ -453,16 +453,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.kritikacheats.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.kritikacheats.json
 
 Package: com.hunter.kritikacheats
-Version: 5.32.1-1
+Version: 5.32.1-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed (@m0hmm3d)
-Installed-Size: 292
+Installed-Size: 296
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.kritikacheats_5.32.1-1_iphoneos-arm64e.deb
-Size: 133306
-MD5sum: 8436e76487e9ad944240eab08e7e8fc5
-SHA1: 237c584316b0c81e267d8096d995715c8b92df88
-SHA256: c5e1a8c6cf22d923e42faffb7365558cc9f04ea5fe1e585cf617020936119f7a
+Filename: ./debs/com.hunter.kritikacheats_5.32.1-2_iphoneos-arm64e.deb
+Size: 139046
+MD5sum: 892dff7cf12860a2da5fe1e6b7d543ef
+SHA1: 1474067ffd344cfc6b6e1bde2d930cf0d50abf97
+SHA256: 02893126889690ce3496d7a867285af6e4ed44df0c2beb5a08a3c85a6f912c11
 Section: Tweaks
 Description: Features: God Mode & 0 Cooldown (Player Only), Unlimited Energy / Stamina & 0 Ability Cost, One-Hit Kill Enemies, Damage & Reward Multiplier (1x - 100x), High Attack & Crit Stat Boost | Telegram: @m0hmm3d
 Author: m0hammed (@m0hmm3d)
@@ -471,16 +471,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.kritikacheats.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.kritikacheats.json
 
 Package: com.hunter.marsaction2
-Version: 1.8.0
+Version: 1.8.0-1
 Architecture: iphoneos-arm64
 Maintainer: m0hammed <https://t.me/m0hmm3d>
-Installed-Size: 532
+Installed-Size: 580
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.hunter.marsaction2_1.8.0_iphoneos-arm64.deb
-Size: 123568
-MD5sum: d1b60151e024013128c6fce8fc186446
-SHA1: 1e0162bed94c9d1cc5c996bad95a7de6775a38bb
-SHA256: 083cce614f11e77a3098892cfaf5c0bad85ff0a8c8e2ba0aa1d657239f5d4b6c
+Filename: ./debs/com.hunter.marsaction2_1.8.0-1_iphoneos-arm64.deb
+Size: 130542
+MD5sum: 6074e831fda610500b8a41875e11c50a
+SHA1: a7044156651657c341388651d4a9a886a12d9ab1
+SHA256: 1b656d448cd1cd7f5c4b6f306ca205a25589ef6d3825154dfc169d7c0c9dcfc8
 Section: Tweaks
 Description: Features: Damage Multiplier (1x-50x), High Burst Mode, Full Hero Energy, Custom Battle Speed, Full Ally Protection, Weaken Enemy Damage, Pause Enemy Skills | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -489,16 +489,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.marsaction2.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.marsaction2.json
 
 Package: com.hunter.marsaction2
-Version: 1.8.0
+Version: 1.8.0-1
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed <https://t.me/m0hmm3d>
-Installed-Size: 532
+Installed-Size: 580
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.hunter.marsaction2_1.8.0_iphoneos-arm64e.deb
-Size: 225608
-MD5sum: 65e42d8a82f1820e93588c3ee81a3fa9
-SHA1: b710702e9bf9126c0f50480814321ca0fc0eebe1
-SHA256: 6c0b5aeb389335c055e1017fe60c9f26cde77db9c4c477b3651840427cabf6dc
+Filename: ./debs/com.hunter.marsaction2_1.8.0-1_iphoneos-arm64e.deb
+Size: 236466
+MD5sum: 276a2b139fd6d6397c6d362f448c4582
+SHA1: 5a28299cacf3685fc7810118555484be14bede61
+SHA256: c925830ffc94b0bf20d8ced7832aefcf1978ef7aaa659102371598ee18c86118
 Section: Tweaks
 Description: Features: Damage Multiplier (1x-50x), High Burst Mode, Full Hero Energy, Custom Battle Speed, Full Ally Protection, Weaken Enemy Damage, Pause Enemy Skills | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -507,16 +507,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.marsaction2.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.marsaction2.json
 
 Package: com.hunter.megamanxdiveofflinecheats
-Version: 1.00.01-1
+Version: 1.00.01-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed (@m0hmm3d)
-Installed-Size: 276
+Installed-Size: 296
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.megamanxdiveofflinecheats_1.00.01-1_iphoneos-arm64.deb
-Size: 100218
-MD5sum: ce91df1c9285f0dc36c3b8ce40c720cf
-SHA1: 905fad3828b9b1f3a20b6d426ff409acfdf4e4b5
-SHA256: 859a1c43f6fd58dfc4cb9994c9f91f073ee20d3bf5ea6427364ab840da5e6105
+Filename: ./debs/com.hunter.megamanxdiveofflinecheats_1.00.01-2_iphoneos-arm64.deb
+Size: 105016
+MD5sum: 7aa57db0129a94e86a50de2560167eb8
+SHA1: 9b2ab772325482cd547f7df18c1cd64faefcd84c
+SHA256: eebf3ea7aa6b8f0445785c130472ca66aa3522f2efb0d75b315a6b626bbd0cce
 Section: Tweaks
 Description: Features: Infinite Health / HP & Vitality, Unlimited Energy & Stamina (999 + 0 Cost), Damage & Reward Multiplier (1x - 100x), Unlimited Coins & Gold, Unlimited Gems / Elemental Metal, Instant Unlimited Hints & No Cooldown, Unlimited Stars, Score & XP Rewards, Check Hook & Patch Status | Telegram: @m0hmm3d
 Author: m0hammed (@m0hmm3d)
@@ -525,16 +525,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.megamanxdiveofflinecheats
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.megamanxdiveofflinecheats.json
 
 Package: com.hunter.megamanxdiveofflinecheats
-Version: 1.00.01-1
+Version: 1.00.01-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed (@m0hmm3d)
-Installed-Size: 276
+Installed-Size: 296
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.megamanxdiveofflinecheats_1.00.01-1_iphoneos-arm64e.deb
-Size: 124078
-MD5sum: 1cfaaf090f613bc767bf4eddc67bae82
-SHA1: 07cc0eec54e3d30f520062722a35ec66dbf934f1
-SHA256: 145e8f3f3e9c751f726917c82a5903c4f215f3b726d8783b332a39aed3a21087
+Filename: ./debs/com.hunter.megamanxdiveofflinecheats_1.00.01-2_iphoneos-arm64e.deb
+Size: 130416
+MD5sum: 52b089c1a0f109ce7f372db72a3f6ff2
+SHA1: e0c8bd2cf5ce255bd3a432c0b819b9d0e61f51c7
+SHA256: 05e9f843e146ff3cb16e81579d37ceadf1f148dfcde4556c1eaadbeda1193191
 Section: Tweaks
 Description: Features: Infinite Health / HP & Vitality, Unlimited Energy & Stamina (999 + 0 Cost), Damage & Reward Multiplier (1x - 100x), Unlimited Coins & Gold, Unlimited Gems / Elemental Metal, Instant Unlimited Hints & No Cooldown, Unlimited Stars, Score & XP Rewards, Check Hook & Patch Status | Telegram: @m0hmm3d
 Author: m0hammed (@m0hmm3d)
@@ -543,16 +543,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.megamanxdiveofflinecheats
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.megamanxdiveofflinecheats.json
 
 Package: com.hunter.mhmenu
-Version: 1.0.12-1
+Version: 1.0.12-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
-Installed-Size: 744
+Installed-Size: 776
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.mhmenu_1.0.12-1_iphoneos-arm64.deb
-Size: 170584
-MD5sum: 1a3d0a02fe2d49f12ad63193a7db38b5
-SHA1: ab911b9e6f589453f4e296de2fd17b3c853f4fcd
-SHA256: a92b284f8ef04b590ad67499f74bf6c07794b9de9de4591fbe78ec29ce5e1ab3
+Filename: ./debs/com.hunter.mhmenu_1.0.12-2_iphoneos-arm64.deb
+Size: 176562
+MD5sum: 255d00433c04cd796233a6001845fe9f
+SHA1: cdbac5b2e0ee9222932692f45baa270030dfff31
+SHA256: 34ad49a301e56595696a566ef1064808564081ade08eb88f4c47bf061d88532c
 Section: Tweaks
 Description: Features: Hunter Attack Multiplier (1x-100x), Hunter HP & Defense Multiplier (1x-100x), Part Break & Stagger Multiplier (1x-100x), Always Weakpoint Hitzone (Soft Meat), Infinite Stamina & Weapon Energy, Multi-Collect / Infinite Gathering Nodes, Lusterwasp Pull to Hunter | Telegram: @m0hmm3d
 Author: m0hammed
@@ -561,16 +561,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.mhmenu.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.mhmenu.json
 
 Package: com.hunter.mhmenu
-Version: 1.0.12-1
+Version: 1.0.12-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
-Installed-Size: 744
+Installed-Size: 776
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.mhmenu_1.0.12-1_iphoneos-arm64e.deb
-Size: 321998
-MD5sum: 977fef65cb65450bbcb642a35049f0da
-SHA1: c063974dad9b60ce9753de1a9cc183d478ed3ec5
-SHA256: e4ee75e048cccee422bd494b0ce20ba9e7389c46b19e9a06254564c3faa28395
+Filename: ./debs/com.hunter.mhmenu_1.0.12-2_iphoneos-arm64e.deb
+Size: 331660
+MD5sum: d8734d9644a24e4d0bedadd203baa1db
+SHA1: 0fc83a5f07f6b7df50b312b67d4682bffbe55190
+SHA256: 9d4dfc70d15d1571d309b1ca93a1e27bfc4b1851da9ca45942cf6f41a03229b2
 Section: Tweaks
 Description: Features: Hunter Attack Multiplier (1x-100x), Hunter HP & Defense Multiplier (1x-100x), Part Break & Stagger Multiplier (1x-100x), Always Weakpoint Hitzone (Soft Meat), Infinite Stamina & Weapon Energy, Multi-Collect / Infinite Gathering Nodes, Lusterwasp Pull to Hunter | Telegram: @m0hmm3d
 Author: m0hammed
@@ -579,16 +579,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.mhmenu.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.mhmenu.json
 
 Package: com.hunter.mhmobileiosshippingcheats
-Version: 1.0.9-1
+Version: 1.0.9-2
 Architecture: iphoneos-arm64
 Maintainer: Hunter <https://t.me/k_770>
-Installed-Size: 532
+Installed-Size: 548
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.mhmobileiosshippingcheats_1.0.9-1_iphoneos-arm64.deb
-Size: 115328
-MD5sum: abd32356a5edeca8d1b8c83d98d05195
-SHA1: 6080d1e4568e0edeba1398d582762f92cea75f2b
-SHA256: 36e87ba1962d2890bad7fbb56f01a90cb6f6b36181522a2421d33fdb5dde6d00
+Filename: ./debs/com.hunter.mhmobileiosshippingcheats_1.0.9-2_iphoneos-arm64.deb
+Size: 121162
+MD5sum: a50d337930197444109599450ac8dfd7
+SHA1: 9f81aaf189541e1f4e98172979a7950493daf003
+SHA256: c769d9d67224df77fce891e0e90979d22fcb8c74a8ddae040c0a6431f568da2e
 Section: Tweaks
 Description: Features: God Mode (No Damage), 1-Hit Kill Monsters, Damage Multiplier (1x-50x), Effective ATK Boost (1x-20x), Instant Part Break, Freeze Monster HP | Telegram: @m0hmm3d
 Author: Hunter <https://t.me/k_770>
@@ -598,16 +598,16 @@ Sileodepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.mhmobileio
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.mhmobileiosshippingcheats.json
 
 Package: com.hunter.mhmobileiosshippingcheats
-Version: 1.0.9-1
+Version: 1.0.9-2
 Architecture: iphoneos-arm64e
 Maintainer: Hunter <https://t.me/k_770>
-Installed-Size: 532
+Installed-Size: 548
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.mhmobileiosshippingcheats_1.0.9-1_iphoneos-arm64e.deb
-Size: 212456
-MD5sum: 439c46778c697698527b188b3ee9c4ec
-SHA1: 0618a1e9dfa85bdce2748bafb881f6cc510f3c9b
-SHA256: ac903ed13ef1d82a406f661ea8b2144a3eadf9ce47443aa67ef96a262e694528
+Filename: ./debs/com.hunter.mhmobileiosshippingcheats_1.0.9-2_iphoneos-arm64e.deb
+Size: 225702
+MD5sum: 0465bd752e6d5efbb3a5d4de17119a09
+SHA1: 90f0d583c062892ebbbff1a282824584532ae2ff
+SHA256: c64ea7d3f289bc43cf7bb36e7eecf026ac296de72cef24bb3198c0e4be1413f3
 Section: Tweaks
 Description: Features: God Mode (No Damage), 1-Hit Kill Monsters, Damage Multiplier (1x-50x), Effective ATK Boost (1x-20x), Instant Part Break, Freeze Monster HP | Telegram: @m0hmm3d
 Author: Hunter <https://t.me/k_770>
@@ -617,16 +617,16 @@ Sileodepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.mhmobileio
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.mhmobileiosshippingcheats.json
 
 Package: com.hunter.mirrorsofalbion
-Version: 9.12-1
+Version: 9.12-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
 Installed-Size: 276
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.mirrorsofalbion_9.12-1_iphoneos-arm64.deb
-Size: 97258
-MD5sum: 35662f3fc9bd52eb5a842daca16265d0
-SHA1: aded3998b23aef5963a0da4f9d49da7611d80e3c
-SHA256: 162fd85c5cb71d4813799fae4e2d0ce0ec0ca14b765b148c1eee8beaff7d254e
+Filename: ./debs/com.hunter.mirrorsofalbion_9.12-2_iphoneos-arm64.deb
+Size: 102092
+MD5sum: 5e0f10d9b8317ceefe29a113dbef58b9
+SHA1: dfc5493509eebcb9f9033c7ba8645ada449d7135
+SHA256: 7a83c1fa3e448ea768214ca3af889150020f33af495d3207b1c8508e93a33bf1
 Section: Tweaks
 Description: Features: Activate Pro Currency & Energy Preset, Freeze Energy (Infinite Energy), Free Purchases, Spend = Gain Currency, Gold & Crystal Multiplier, EXP Multiplier | Telegram: @m0hmm3d
 Author: m0hammed
@@ -635,16 +635,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.mirrorsofalbion.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.mirrorsofalbion.json
 
 Package: com.hunter.mirrorsofalbion
-Version: 9.12-1
+Version: 9.12-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
 Installed-Size: 276
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.mirrorsofalbion_9.12-1_iphoneos-arm64e.deb
-Size: 120108
-MD5sum: 9222f3eaada73ae9b5bdb9a9ec87ed7a
-SHA1: 0f835b81a1e2b4a9c5b1ccf037931083b97406d0
-SHA256: ed153cb6d3b0ea36803ad84a530de773e65a9b89ece8b6012b87835d03e47d58
+Filename: ./debs/com.hunter.mirrorsofalbion_9.12-2_iphoneos-arm64e.deb
+Size: 126940
+MD5sum: c7534f451ae9d2c9f74e64b27d921d21
+SHA1: 00c790283c7a7ad27271ed412e2aff461488a82c
+SHA256: 582162dc545fab82b7a277f1d5f2cc465a3c4e3f29107eeb6cda215fa0237d45
 Section: Tweaks
 Description: Features: Activate Pro Currency & Energy Preset, Freeze Energy (Infinite Energy), Free Purchases, Spend = Gain Currency, Gold & Crystal Multiplier, EXP Multiplier | Telegram: @m0hmm3d
 Author: m0hammed
@@ -653,15 +653,15 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.mirrorsofalbion.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.mirrorsofalbion.json
 
 Package: com.hunter.mw2
-Version: 2026.3.4-1
+Version: 2026.3.4-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
-Installed-Size: 308
-Filename: ./debs/com.hunter.mw2_2026.3.4-1_iphoneos-arm64.deb
-Size: 112484
-MD5sum: f168a38aaaab156020f36a7ab8af43c7
-SHA1: 644ccf059a9c4dbb2ce231a16ba1f871d96c9595
-SHA256: 7545c3187612cde141d1ec28ee40212639914f33d3cecfa2e872f91c40eb81f5
+Installed-Size: 312
+Filename: ./debs/com.hunter.mw2_2026.3.4-2_iphoneos-arm64.deb
+Size: 117134
+MD5sum: dd827f19dfb8b07b1e0e6db367d9a121
+SHA1: e815ecb31f8ca5a2bae00262cf801cfe23c939cf
+SHA256: 232a7f2fff8a9d549f86587388e5a294f547a1af2828f594a7853ab3c9eabcb9
 Section: Tweaks
 Description: Features: Unlock All Campaign Maps & Episodes, Unlock All Heroes & Unlimited Charges, Unlock Premium, Forge & All Features, Zero Skill Cooldown (Instant Reuse), Zero Skill Energy Cost, Infinite Skill Energy (Max Energy), Max Morale (5 Stars) & 0 Morale Timer, Instant Capture / 0 Enemy HP on Attack (+14 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -670,15 +670,15 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.mw2.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.mw2.json
 
 Package: com.hunter.mw2
-Version: 2026.3.4-1
+Version: 2026.3.4-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
-Installed-Size: 308
-Filename: ./debs/com.hunter.mw2_2026.3.4-1_iphoneos-arm64e.deb
-Size: 137536
-MD5sum: 3756c2afe5a185ba01c25f2c71319bb9
-SHA1: 6b73f436be79272738a8590717c639ccb308d631
-SHA256: 61fc3f3ed3a7128e74cb15776ba2463265391d1fba5ff9621ee776d7417e727e
+Installed-Size: 312
+Filename: ./debs/com.hunter.mw2_2026.3.4-2_iphoneos-arm64e.deb
+Size: 143576
+MD5sum: 572bfbc68709ee344e6de71e59e70956
+SHA1: 27b1939a78b53ee0d02fb1118baa9700122d0c83
+SHA256: 21533885089c9a1bc1f27826f7635664bf1bff009fcbe2c8593e2a6360edd356
 Section: Tweaks
 Description: Features: Unlock All Campaign Maps & Episodes, Unlock All Heroes & Unlimited Charges, Unlock Premium, Forge & All Features, Zero Skill Cooldown (Instant Reuse), Zero Skill Energy Cost, Infinite Skill Energy (Max Energy), Max Morale (5 Stars) & 0 Morale Timer, Instant Capture / 0 Enemy HP on Attack (+14 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -687,16 +687,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.mw2.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.mw2.json
 
 Package: com.hunter.neoartifacts
-Version: 1.5.0
+Version: 1.5.0-1
 Architecture: iphoneos-arm64
 Maintainer: m0hammed <https://t.me/m0hmm3d>
-Installed-Size: 516
+Installed-Size: 532
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.hunter.neoartifacts_1.5.0_iphoneos-arm64.deb
-Size: 114200
-MD5sum: c280a87705ab6c8e6a84bd8c35855cb1
-SHA1: 300221532021dd0d2257a5307b5e7f78b9fe8145
-SHA256: 4c2a07d37a5ed8064c3769c1412c4ca3440c002c9ad5fac401853ca143ae991c
+Filename: ./debs/com.hunter.neoartifacts_1.5.0-1_iphoneos-arm64.deb
+Size: 119298
+MD5sum: c704b7a22b3f11f8f6db14fc16749aba
+SHA1: d9396c316c6b47b0b74a335bba4e044650213569
+SHA256: 66da89bbfe1bc61c13b60443a19509362e70d36a972b730561b20a0b179fa605
 Section: Tweaks
 Description: Features: Damage Multiplier (1x-50x), High Burst (50x), Defense Multiplier, Incoming Damage Reduction, God Mode (0 Incoming Damage) | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -705,16 +705,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.neoartifacts.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.neoartifacts.json
 
 Package: com.hunter.neoartifacts
-Version: 1.5.0
+Version: 1.5.0-1
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed <https://t.me/m0hmm3d>
-Installed-Size: 516
+Installed-Size: 532
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.hunter.neoartifacts_1.5.0_iphoneos-arm64e.deb
-Size: 207196
-MD5sum: abec529e99795eb2af8954eea6f570dd
-SHA1: edf790b894cb83071010250532928e82a118a1ea
-SHA256: 07956498220e4bd9b51f19fdd4738805f7fc118316cf08585c661cb286bc5847
+Filename: ./debs/com.hunter.neoartifacts_1.5.0-1_iphoneos-arm64e.deb
+Size: 221932
+MD5sum: 5d783f77d8c98ea348efda5114dcdabb
+SHA1: 521d8c44532fb99fe6a2274cdd536878f97dee79
+SHA256: d5b08fc9f040740eff4dc064b48bfd272c896e687bf80ee2e06a412a5989a0e8
 Section: Tweaks
 Description: Features: Damage Multiplier (1x-50x), High Burst (50x), Defense Multiplier, Incoming Damage Reduction, God Mode (0 Incoming Damage) | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -723,16 +723,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.neoartifacts.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.neoartifacts.json
 
 Package: com.hunter.nfsnolimits
-Version: 9.6.01-1
+Version: 9.6.01-2
 Architecture: iphoneos-arm64
 Maintainer: Hunter
-Installed-Size: 564
+Installed-Size: 596
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.nfsnolimits_9.6.01-1_iphoneos-arm64.deb
-Size: 121984
-MD5sum: 5120263307e3a4ff2fbfdab90c62ce70
-SHA1: b9d046c032e01b6af72691f8dc3ede000ed017c4
-SHA256: 3a48edee056ab7f5c23618201ceeff8b5a6d9d37d556544b6e639ac54e9898c7
+Filename: ./debs/com.hunter.nfsnolimits_9.6.01-2_iphoneos-arm64.deb
+Size: 129900
+MD5sum: 4c12d1df68b67d093be7c8524426ef80
+SHA1: 69d8b1b8ebf003bcee4583ed18a844eba0232d7e
+SHA256: 9d872a4d602e4358c507f1d8c7eab50dfb40d36366eee50cb25970a6fe83e91e
 Section: Tweaks
 Description: Features: 0 Cost / Free Shopping, Unlimited Currencies, +5M Cash & +50K Gold, Unlock All Cars & Blueprints, VIP 10, Infinite Nitro, Speed/PR Boost, Skip Race & Auto-Win (+14 more) | Telegram: @m0hmm3d
 Author: Hunter
@@ -741,16 +741,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.nfsnolimits.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.nfsnolimits.json
 
 Package: com.hunter.nfsnolimits
-Version: 9.6.01-1
+Version: 9.6.01-2
 Architecture: iphoneos-arm64e
 Maintainer: Hunter
-Installed-Size: 564
+Installed-Size: 596
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.nfsnolimits_9.6.01-1_iphoneos-arm64e.deb
-Size: 226838
-MD5sum: d6a578818fa357e6f4791fc153f452e2
-SHA1: 49d91b2643cdd3fde7e6e2a67c4eaaf3e1a123c3
-SHA256: 95d0d0b33cdc2c0f8410e3f6303916950c5602da9c6c7959a2c243688a0361e8
+Filename: ./debs/com.hunter.nfsnolimits_9.6.01-2_iphoneos-arm64e.deb
+Size: 238066
+MD5sum: 1802b1f090e3db746ac0150eb777fbc0
+SHA1: f76574475359d9b71a61ea7055cc98703e2c3856
+SHA256: 530074f002e370d4c316d4cc0c98fc42982b2ae1a1f004208dced8580b773819
 Section: Tweaks
 Description: Features: 0 Cost / Free Shopping, Unlimited Currencies, +5M Cash & +50K Gold, Unlock All Cars & Blueprints, VIP 10, Infinite Nitro, Speed/PR Boost, Skip Race & Auto-Win (+14 more) | Telegram: @m0hmm3d
 Author: Hunter
@@ -759,16 +759,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.nfsnolimits.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.nfsnolimits.json
 
 Package: com.hunter.nova
-Version: 1.4.5
+Version: 1.4.5-1
 Architecture: iphoneos-arm64
 Maintainer: m0hammed <https://t.me/m0hmm3d>
-Installed-Size: 580
+Installed-Size: 616
 Depends: mobilesubstrate | ellekit
-Filename: ./debs/com.hunter.nova_1.4.5_iphoneos-arm64.deb
-Size: 127132
-MD5sum: bee95f9bc1d0b66755508eb5a66a247e
-SHA1: 65c8474c71ffe68a4460ea6ae386c9d63abe7118
-SHA256: 47ad073d0a86b296f2bffdb2047580f0ad89316aeb524776b0be30480e7a133d
+Filename: ./debs/com.hunter.nova_1.4.5-1_iphoneos-arm64.deb
+Size: 134076
+MD5sum: 87bf1160fd79b077f1fa2ec7ab873baf
+SHA1: 69671d1c9af0405521a77722c0352198a8f4c11e
+SHA256: 6b7465b8608b1e8881d6a5011ac55bcc88060016dd38ad64a6299c1605e7b003
 Section: Tweaks
 Description: Features: Damage Multiplier (1x-50x), High Burst Mode, Full Bloodsoul & Zero-Cost Skills, Custom Battle Speed, Full Ally Protection, Defense Multiplier, Weaken Enemy Attack, Pause Enemy AI, Instant Heal & Wave Clear | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -777,16 +777,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.nova.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.nova.json
 
 Package: com.hunter.nova
-Version: 1.4.5
+Version: 1.4.5-1
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed <https://t.me/m0hmm3d>
-Installed-Size: 580
+Installed-Size: 616
 Depends: mobilesubstrate | ellekit
-Filename: ./debs/com.hunter.nova_1.4.5_iphoneos-arm64e.deb
-Size: 233030
-MD5sum: c6b743f6dfc35ea489ab2574d5ece60c
-SHA1: 2e2f14a783290a5a7b585f0ef4a064f470c0e7d9
-SHA256: 3d0b8572ccc51e0bc86867946ccb898d7461b940ab8b5624921f48e098c55071
+Filename: ./debs/com.hunter.nova_1.4.5-1_iphoneos-arm64e.deb
+Size: 244986
+MD5sum: 10efc03e03607c7241be30b7c87c0736
+SHA1: c16366ff64cb7a0c1647363638cc2021ee0f9749
+SHA256: 722c9410f0bb2b744d180d713c1fdb293693c146cd70910bc6db261d1ac58cd0
 Section: Tweaks
 Description: Features: Damage Multiplier (1x-50x), High Burst Mode, Full Bloodsoul & Zero-Cost Skills, Custom Battle Speed, Full Ally Protection, Defense Multiplier, Weaken Enemy Attack, Pause Enemy AI, Instant Heal & Wave Clear | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -795,16 +795,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.nova.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.nova.json
 
 Package: com.hunter.nte
-Version: 1.5.0-1
+Version: 1.5.0-2
 Architecture: iphoneos-arm64
 Maintainer: Hunter <https://t.me/k_770>
-Installed-Size: 548
+Installed-Size: 584
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.nte_1.5.0-1_iphoneos-arm64.deb
-Size: 119752
-MD5sum: c0634d243ef8911f35783b34368a9d2f
-SHA1: 946d39a3d3d87aeda9fb582489bac6936cf172f9
-SHA256: 4804a7d74ac3d37ca6cca0809384becec50962be8301725e4045b7cb10e7d76c
+Filename: ./debs/com.hunter.nte_1.5.0-2_iphoneos-arm64.deb
+Size: 126588
+MD5sum: ed11730cc486ad453609708d85b0e2bf
+SHA1: 492b4895eafd69016369428b0fc521fa0f98e400
+SHA256: fe92ba9e25334851a1fe7ab200fd74346624a17c552803128b0cf5a52bc78e68
 Section: Tweaks
 Description: Features: God Mode, One-Hit Kill, Oracle Stone Auto-Open, Gift & Treasure Auto-Unlock, Auto Collapse Magic Boxes, 5x Multi Magic Spin, Auto Claim Bank Awards, Claim All Bank Awards & Quests | Telegram: @m0hmm3d
 Author: Hunter <https://t.me/k_770>
@@ -814,16 +814,16 @@ Sileodepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.nte.json
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.nte.json
 
 Package: com.hunter.nte
-Version: 1.5.0-1
+Version: 1.5.0-2
 Architecture: iphoneos-arm64e
 Maintainer: Hunter <https://t.me/k_770>
-Installed-Size: 548
+Installed-Size: 584
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.nte_1.5.0-1_iphoneos-arm64e.deb
-Size: 222148
-MD5sum: 787f96589f690d1ea7776bd76241470d
-SHA1: 09aca7c512f58bc42650aaa819dda664150108be
-SHA256: 779cf1652dba0b37b4d5e8a0aa588ddd32e140c8284801d580c054e9d2478f17
+Filename: ./debs/com.hunter.nte_1.5.0-2_iphoneos-arm64e.deb
+Size: 233588
+MD5sum: 990bce0e75e474f9970fc92564895254
+SHA1: 791d98a2fdd1abf753d16bae4af0660fe0775794
+SHA256: e225e234e9161d338c634507795075831e4622f8a950eda4cfba5d652ddf66df
 Section: Tweaks
 Description: Features: God Mode, One-Hit Kill, Oracle Stone Auto-Open, Gift & Treasure Auto-Unlock, Auto Collapse Magic Boxes, 5x Multi Magic Spin, Auto Claim Bank Awards, Claim All Bank Awards & Quests | Telegram: @m0hmm3d
 Author: Hunter <https://t.me/k_770>
@@ -833,16 +833,16 @@ Sileodepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.nte.json
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.nte.json
 
 Package: com.hunter.oncehuman
-Version: 1.0.45
+Version: 1.0.45-1
 Architecture: iphoneos-arm64
 Maintainer: m0hammed <https://t.me/m0hmm3d>
-Installed-Size: 548
+Installed-Size: 584
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.hunter.oncehuman_1.0.45_iphoneos-arm64.deb
-Size: 121508
-MD5sum: 00dcd5eab77db5fac9dcebf4d8a82267
-SHA1: b25ce4e9b3d921e6f798fc6c664ef8cbee774021
-SHA256: ba374439a8ec08bf9b4c0e02a0a7ddf978f0d7d058c1085cf6520cd6fc63dcab
+Filename: ./debs/com.hunter.oncehuman_1.0.45-1_iphoneos-arm64.deb
+Size: 128448
+MD5sum: 6a5fa0a3d6977affd324c9972e580b32
+SHA1: b3ad1c6be009ef2801bfca5fab86093cd32c2e14
+SHA256: 44143deb614f30c6dee301f374b0cea005c2783a7799e832ec813fe8031ef474
 Section: Tweaks
 Description: Features: 2D Mini-Radar, External 2D ESP (Boxes, Snaplines & Distance), Custom Camera FOV, No Camera Recoil ViewKick, No Hit-Flinch, No Camera Shake | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -851,16 +851,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.oncehuman.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.oncehuman.json
 
 Package: com.hunter.oncehuman
-Version: 1.0.45
+Version: 1.0.45-1
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed <https://t.me/m0hmm3d>
-Installed-Size: 548
+Installed-Size: 584
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.hunter.oncehuman_1.0.45_iphoneos-arm64e.deb
-Size: 226050
-MD5sum: be93eef210b48a3209239a74b75cec98
-SHA1: 235b8a93d6fb3dbff83cfdcd9c4210bbaba388de
-SHA256: d7064ec589fef0864ddff17e1ff96265b7c7b8f3be820fa09de8f0c5bd2b2ed1
+Filename: ./debs/com.hunter.oncehuman_1.0.45-1_iphoneos-arm64e.deb
+Size: 236912
+MD5sum: 4db3f44bc7a624085213bb9dfaa44546
+SHA1: fb2554653405f405680e6dbafd17d1432f1f8f7e
+SHA256: 37fc1e596640f193a81349e66e442a1eadfd4e0059d68bf8d1841b08f5771f2c
 Section: Tweaks
 Description: Features: 2D Mini-Radar, External 2D ESP (Boxes, Snaplines & Distance), Custom Camera FOV, No Camera Recoil ViewKick, No Hit-Flinch, No Camera Shake | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -869,16 +869,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.oncehuman.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.oncehuman.json
 
 Package: com.hunter.outerplanecheats
-Version: 1.4.22-1
+Version: 1.4.22-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed (@m0hmm3d)
-Installed-Size: 308
+Installed-Size: 312
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.outerplanecheats_1.4.22-1_iphoneos-arm64.deb
-Size: 112668
-MD5sum: 8e5de5d0855bc518fcaafd09dc05c8c3
-SHA1: bf839d98db07afaa5557af7943a90763fd0a0624
-SHA256: f53424576018111c3fd8e7b8eb4180827f7a78b98e3809324ef88ddf8a400a22
+Filename: ./debs/com.hunter.outerplanecheats_1.4.22-2_iphoneos-arm64.deb
+Size: 116780
+MD5sum: 4a6e2308704b062a5edff21984d663c2
+SHA1: 0b2f82940d00751921ea3698c1d8c31997973d14
+SHA256: afd5bbaa330f7e1f77da486f4a0bde3c464f73b16709826f933a7d0716b4adff
 Section: Tweaks
 Description: Features: God Mode & 0 Cooldown (Player Only), One-Hit Kill Enemies, Damage & Reward Multiplier (1x - 100x), Bypass Battle Damage Cap, Auto-Unlinked Team Detection | Telegram: @m0hmm3d
 Author: m0hammed (@m0hmm3d)
@@ -887,16 +887,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.outerplanecheats.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.outerplanecheats.json
 
 Package: com.hunter.outerplanecheats
-Version: 1.4.22-1
+Version: 1.4.22-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed (@m0hmm3d)
-Installed-Size: 308
+Installed-Size: 312
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.outerplanecheats_1.4.22-1_iphoneos-arm64e.deb
-Size: 137654
-MD5sum: 99d55cd132aa9719a6eba73100057ead
-SHA1: fdbf8cac3b031be6f2737af92eae2ce4cd9431c4
-SHA256: 6dc96099ce67dc6e4d9810f2d5a9857dd875fc838ba980e37f9f3e35d3e37394
+Filename: ./debs/com.hunter.outerplanecheats_1.4.22-2_iphoneos-arm64e.deb
+Size: 143130
+MD5sum: 7184f3be2c22655e51e4b30f8349fed5
+SHA1: 3cd9f02f5c6357d2337b53d073615de1f84bf1c9
+SHA256: 889908f28b52ba529f71251929ad73aaf8f37c60ba3223b095042ade5d0061cd
 Section: Tweaks
 Description: Features: God Mode & 0 Cooldown (Player Only), One-Hit Kill Enemies, Damage & Reward Multiplier (1x - 100x), Bypass Battle Damage Cap, Auto-Unlinked Team Detection | Telegram: @m0hmm3d
 Author: m0hammed (@m0hmm3d)
@@ -905,16 +905,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.outerplanecheats.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.outerplanecheats.json
 
 Package: com.hunter.p5x
-Version: 4.13.1-1
+Version: 4.13.1-2
 Architecture: iphoneos-arm64
 Maintainer: Hunter <https://t.me/k_770>
-Installed-Size: 616
+Installed-Size: 648
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.p5x_4.13.1-1_iphoneos-arm64.deb
-Size: 130750
-MD5sum: e6b3fece4a313d192dd33fb1449c94b7
-SHA1: be7107635f797a5c025c93512778176306025073
-SHA256: f9e3e294efa82d67262eed3276e23e9c5175ed189c38d6aab6ed15fd3a6b6f0a
+Filename: ./debs/com.hunter.p5x_4.13.1-2_iphoneos-arm64.deb
+Size: 136450
+MD5sum: 4ea036e8830252118eb7404a75e99947
+SHA1: 15fcdef57da3516edc9e21e8c5cc1e478398ba9d
+SHA256: fc1a7e7f15e4ea2b1c210366f2a49bc3117e7e62b214b7af08b1b691b2e5728f
 Section: Tweaks
 Description: Features: Activate All Chests, Third Eye & Full Radar, Reveal All Palace & City Treasure Chests, Auto-Open Nearby Treasure Chests, Always-On Third Eye, Treasure Chest Open Distance (1x-20x), Unlock All Map Blocks & Clear Fog, Hide Patrol NPC Cones, Map Detect Distance & Icon Scale, Local Palace/Minigame Multipliers | Telegram: @m0hmm3d
 Author: Hunter <https://t.me/k_770>
@@ -924,16 +924,16 @@ Sileodepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.p5x.json
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.p5x.json
 
 Package: com.hunter.p5x
-Version: 4.13.1-1
+Version: 4.13.1-2
 Architecture: iphoneos-arm64e
 Maintainer: Hunter <https://t.me/k_770>
-Installed-Size: 616
+Installed-Size: 648
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.p5x_4.13.1-1_iphoneos-arm64e.deb
-Size: 238902
-MD5sum: 351ee027caa78de29f8bb43d0a9fbd5a
-SHA1: 0831791333f7819ca1a3f6a7ad421d43bfa7b282
-SHA256: 4a06fe649c603702b487a587b4f9ff3ce0afe61bc97884f50fb1687fe14b45a1
+Filename: ./debs/com.hunter.p5x_4.13.1-2_iphoneos-arm64e.deb
+Size: 249594
+MD5sum: 6f186313cd879b0ef1f85f01edae18e1
+SHA1: 6eab7bf71fdaf89c1bad05caaec08e70cf142d60
+SHA256: 479cd60cce4726c78b4bcfd6d8f0209096e4418ae35d41d19d7237ac08d43c21
 Section: Tweaks
 Description: Features: Activate All Chests, Third Eye & Full Radar, Reveal All Palace & City Treasure Chests, Auto-Open Nearby Treasure Chests, Always-On Third Eye, Treasure Chest Open Distance (1x-20x), Unlock All Map Blocks & Clear Fog, Hide Patrol NPC Cones, Map Detect Distance & Icon Scale, Local Palace/Minigame Multipliers | Telegram: @m0hmm3d
 Author: Hunter <https://t.me/k_770>
@@ -943,16 +943,16 @@ Sileodepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.p5x.json
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.p5x.json
 
 Package: com.hunter.pascalswagermenu
-Version: 1.11.12-1
+Version: 1.11.12-2
 Architecture: iphoneos-arm64
 Maintainer: hunter
-Installed-Size: 292
+Installed-Size: 312
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.pascalswagermenu_1.11.12-1_iphoneos-arm64.deb
-Size: 109148
-MD5sum: 73d6352db3e48d8a8f46c0bae318e3cd
-SHA1: beec692fc48cd5422732e2c17346345604c42893
-SHA256: 0ec6163a38923d0df0886f2af0f8e546bcee37e5cfd64636b7ca87fd2ce0f977
+Filename: ./debs/com.hunter.pascalswagermenu_1.11.12-2_iphoneos-arm64.deb
+Size: 114030
+MD5sum: 68fb3a9258ed07d64dae9b5ace7c7fa7
+SHA1: 5922af62ae440b8eb7a7be239c5e3431d43d2e85
+SHA256: b83f2683c19cf0543de9906e849ed1b31570eee4db949605f6af2692bee5bf08
 Section: Tweaks
 Description: Features: God Mode (Invincible), Auto-Max All Bars, Defense Multiplier, 1-Hit Kill Enemies, Damage Multiplier, Attack Stat Multiplier, 100% Critical Hit, Infinite Stamina & No Cooldown (+14 more) | Telegram: @m0hmm3d
 Author: hunter
@@ -961,16 +961,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.pascalswagermenu.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.pascalswagermenu.json
 
 Package: com.hunter.pascalswagermenu
-Version: 1.11.12-1
+Version: 1.11.12-2
 Architecture: iphoneos-arm64e
 Maintainer: hunter
-Installed-Size: 292
+Installed-Size: 312
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.pascalswagermenu_1.11.12-1_iphoneos-arm64e.deb
-Size: 132510
-MD5sum: 8bc420431c320264319de91d4fce1b6f
-SHA1: ac7e1f6fce31ab8c085a10796eebe21d6e0d5f22
-SHA256: a795c3abd88ba114d23b525dafe9c527009690776718c56375057a497d69c1f4
+Filename: ./debs/com.hunter.pascalswagermenu_1.11.12-2_iphoneos-arm64e.deb
+Size: 139182
+MD5sum: e26a580debe096c37cac29cf4209be87
+SHA1: fe1244d5574b82c958a6403a95defcf8e0ead2fd
+SHA256: 20ae68d6e3bf133478d12d824aa0528122c0250eb13cfb4d43fd599a77ebb188
 Section: Tweaks
 Description: Features: God Mode (Invincible), Auto-Max All Bars, Defense Multiplier, 1-Hit Kill Enemies, Damage Multiplier, Attack Stat Multiplier, 100% Critical Hit, Infinite Stamina & No Cooldown (+14 more) | Telegram: @m0hmm3d
 Author: hunter
@@ -979,16 +979,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.pascalswagermenu.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.pascalswagermenu.json
 
 Package: com.hunter.resonancesolstice
-Version: 1.7.0
+Version: 1.7.0-1
 Architecture: iphoneos-arm64
 Maintainer: m0hammed <https://t.me/m0hmm3d>
 Installed-Size: 532
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.hunter.resonancesolstice_1.7.0_iphoneos-arm64.deb
-Size: 114270
-MD5sum: 6f76e7f22faf04072d3a60e3f2cb12f5
-SHA1: 593b340518dbcf0a63c9f0bba76a20c1bd52c7fa
-SHA256: 8288c2a1770cf23f6b55afd9a2e23a8e1a62b66609c3aa0adbf3d957c5b72cde
+Filename: ./debs/com.hunter.resonancesolstice_1.7.0-1_iphoneos-arm64.deb
+Size: 120756
+MD5sum: 19dde965149a0c747362a1acf188a89d
+SHA1: 1793883882b223eb7da9ba7b15cd8fdac367262d
+SHA256: ba1df4759380564e748a66a1101debf8e9c37995162a762ada49353fed4d659b
 Section: Tweaks
 Description: Features: Smart Anti-Overkill Cap, Safe Min-Damage Floor, Damage Multiplier (1x-50x), High Burst / 1-Hit (HP-Capped), Defense Multiplier, God Mode (Protected) | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -997,16 +997,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.resonancesolstice.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.resonancesolstice.json
 
 Package: com.hunter.resonancesolstice
-Version: 1.7.0
+Version: 1.7.0-1
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed <https://t.me/m0hmm3d>
 Installed-Size: 532
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.hunter.resonancesolstice_1.7.0_iphoneos-arm64e.deb
-Size: 210300
-MD5sum: 3055b90e6c2358b80e5e5626867c3e08
-SHA1: f50dee29453bfa8e7eb3d9714d04642f7c9e28fd
-SHA256: 12e1752a5a1e08ea41da171a99ff4f2e3d06a320b57e5b112cfce725c4fd36b1
+Filename: ./debs/com.hunter.resonancesolstice_1.7.0-1_iphoneos-arm64e.deb
+Size: 224984
+MD5sum: dea8cf7cefa3f26aa8409bb09bcce961
+SHA1: 685abec894a4a2fa5dc71bb6692abc59d21a57cb
+SHA256: 026634bc51ad8b64870a731cfafc4b6793e9b6434d0ee05764cf93264bad2119
 Section: Tweaks
 Description: Features: Smart Anti-Overkill Cap, Safe Min-Damage Floor, Damage Multiplier (1x-50x), High Burst / 1-Hit (HP-Capped), Defense Multiplier, God Mode (Protected) | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -1015,16 +1015,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.resonancesolstice.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.resonancesolstice.json
 
 Package: com.hunter.se4modmenu
-Version: 1.2.6-1
+Version: 1.2.6-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
-Installed-Size: 628
+Installed-Size: 644
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.se4modmenu_1.2.6-1_iphoneos-arm64.deb
-Size: 151464
-MD5sum: fd7f425ae6b43712b3b6fcfafb7b2886
-SHA1: 9bbb35937268c2d263c665331eb6621ad396f0d6
-SHA256: f1105ad7b6620212e932271af81f5517f761e2408d468aea46fbddb275f40950
+Filename: ./debs/com.hunter.se4modmenu_1.2.6-2_iphoneos-arm64.deb
+Size: 158470
+MD5sum: 85671fe976e4f0ed27a13d520a4b1e38
+SHA1: 8410c44b24762da49fb2c14d25cdf3470f1cf8fd
+SHA256: 76028ba2fd6bee9eb34e1b3021e1b857fa784ebf5d0bafa503bc15de57badc90
 Section: Tweaks
 Description: Features: God Mode (Player Immunity), Incoming Bullet Damage Scale, Lock Resting Heart Rate (~55 BPM), Unlimited Empty Lung & Focus, Infinite Magazine Ammo (No Reload), Infinite Reserve Ammo & Items, No Bullet Spread (Laser Accuracy), No Weapon Recoil (+10 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1033,16 +1033,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.se4modmenu.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.se4modmenu.json
 
 Package: com.hunter.se4modmenu
-Version: 1.2.6-1
+Version: 1.2.6-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
-Installed-Size: 628
+Installed-Size: 644
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.se4modmenu_1.2.6-1_iphoneos-arm64e.deb
-Size: 283980
-MD5sum: c7b9aaeca474fac8e354945aceea5314
-SHA1: fd878c6ada83b2d3a87785889035b9f8036b0840
-SHA256: 037c972130fb8f1473603fb3d2b55e799b5b1e53680b5570251b8cc06050d6a7
+Filename: ./debs/com.hunter.se4modmenu_1.2.6-2_iphoneos-arm64e.deb
+Size: 296342
+MD5sum: 0b0820fffdb894794aef46e3ec96cec6
+SHA1: 65a3e49a58191fe7f2477763d57f03fcb9c018aa
+SHA256: 604441ff083194c0ad2772674887528e16f8bf23da93eb2636f1d44e6900507e
 Section: Tweaks
 Description: Features: God Mode (Player Immunity), Incoming Bullet Damage Scale, Lock Resting Heart Rate (~55 BPM), Unlimited Empty Lung & Focus, Infinite Magazine Ammo (No Reload), Infinite Reserve Ammo & Items, No Bullet Spread (Laser Accuracy), No Weapon Recoil (+10 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1051,16 +1051,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.se4modmenu.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.se4modmenu.json
 
 Package: com.hunter.seekersnotescheats
-Version: 2.82.2-1
+Version: 2.82.2-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed (@m0hmm3d)
-Installed-Size: 292
+Installed-Size: 296
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.seekersnotescheats_2.82.2-1_iphoneos-arm64.deb
-Size: 107606
-MD5sum: 2e5eed635d42d0bc01312211a307e52c
-SHA1: ff977a699f4f9347446681b87f9c21a1be7d7c1e
-SHA256: 1acbe238a1f758cb64c24882801643d7b35b873df615bdbdf3b65b914564619e
+Filename: ./debs/com.hunter.seekersnotescheats_2.82.2-2_iphoneos-arm64.deb
+Size: 112248
+MD5sum: 3634f72fc25d78ddbc2a42c127dd0698
+SHA1: 0c2332259056652c34e40f887be272c38c848583
+SHA256: 97fef2b8de9f1160d606a6c68b7d15a3a451718eb9e36297e8664e251af31b04
 Section: Tweaks
 Description: Features: Unlimited Energy & Stamina (999 + 0 Cost), XP & Coins Reward Multiplier (1x - 100x), Unlimited Coins & Gold, Unlimited Rubies, Gems & Event Tokens, Check Hook & Patch Status | Telegram: @m0hmm3d
 Author: m0hammed (@m0hmm3d)
@@ -1069,16 +1069,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.seekersnotescheats.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.seekersnotescheats.json
 
 Package: com.hunter.seekersnotescheats
-Version: 2.82.2-1
+Version: 2.82.2-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed (@m0hmm3d)
-Installed-Size: 292
+Installed-Size: 296
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.seekersnotescheats_2.82.2-1_iphoneos-arm64e.deb
-Size: 130620
-MD5sum: af7e773157818029980bcfcc986b5248
-SHA1: cf68d00358ec8a4dd264529b95d016d784fca9b7
-SHA256: cda70831316896dff07866c622d1df75a40625bbd95260af7423d4e96562fd55
+Filename: ./debs/com.hunter.seekersnotescheats_2.82.2-2_iphoneos-arm64e.deb
+Size: 137220
+MD5sum: ec337fa32c585b7ea5a86ff95f91f060
+SHA1: a8901afef1bb553c5a735049c8f181671d617d23
+SHA256: c747987b44dc98fe1cf89e5f628e2bc33e75b59b478faf75d3d7ab3304b2a56f
 Section: Tweaks
 Description: Features: Unlimited Energy & Stamina (999 + 0 Cost), XP & Coins Reward Multiplier (1x - 100x), Unlimited Coins & Gold, Unlimited Rubies, Gems & Event Tokens, Check Hook & Patch Status | Telegram: @m0hmm3d
 Author: m0hammed (@m0hmm3d)
@@ -1087,16 +1087,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.seekersnotescheats.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.seekersnotescheats.json
 
 Package: com.hunter.simcity
-Version: 1.84.1-1
+Version: 1.84.1-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
-Installed-Size: 532
+Installed-Size: 580
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.simcity_1.84.1-1_iphoneos-arm64.deb
-Size: 119610
-MD5sum: bf89f74165610f91ee343e680076d162
-SHA1: b75cfcf2da37846acc289f8cd54631b02fd605eb
-SHA256: 5c0e2fa0e8cf81d773aa89fe3993ac11865758386951297c74b2e2fa3d0a0a91
+Filename: ./debs/com.hunter.simcity_1.84.1-2_iphoneos-arm64.deb
+Size: 126844
+MD5sum: f4fe4b46b37bf1b2122cc74db9dfde29
+SHA1: e0483b9a8bc121e9ab4c0884ab57fd4bee022810
+SHA256: acb588fe4f56ce9bb3e293e33cb649dcd7a4a74c9d3e4a888da281c8bc6130c0
 Section: Tweaks
 Description: Features: Instant Production & Crafting, Free Speed-Up (0 SimCash), Free Purchases & Upgrades (0 Cost), Add Simoleons/SimCash/Golden Keys, XP Multiplier & Instant Level Up (+9 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1105,16 +1105,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.simcity.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.simcity.json
 
 Package: com.hunter.simcity
-Version: 1.84.1-1
+Version: 1.84.1-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
-Installed-Size: 532
+Installed-Size: 580
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.simcity_1.84.1-1_iphoneos-arm64e.deb
-Size: 218622
-MD5sum: 1733b8e0807ef50304016f8fa7337027
-SHA1: 95f9ab0d82bb151b408d8d85796685f315f663d8
-SHA256: 4607c8a150155410997c79281d89bf515fc7a571c61b80deb398d6fa29fb8e2a
+Filename: ./debs/com.hunter.simcity_1.84.1-2_iphoneos-arm64e.deb
+Size: 230676
+MD5sum: d4424d7c31bce092f1c8642116015a5d
+SHA1: b170c96f1b90ea04316cfdf7da2bd79ea7830d50
+SHA256: df969d3a3d07ff7bf719fb6142ffec3296c48f0f359ad50d3fa8de508cbad3c2
 Section: Tweaks
 Description: Features: Instant Production & Crafting, Free Speed-Up (0 SimCash), Free Purchases & Upgrades (0 Cost), Add Simoleons/SimCash/Golden Keys, XP Multiplier & Instant Level Up (+9 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1123,16 +1123,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.simcity.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.simcity.json
 
 Package: com.hunter.simsfreeplay
-Version: 119.0.1-1
+Version: 119.0.1-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
-Installed-Size: 532
+Installed-Size: 564
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.simsfreeplay_119.0.1-1_iphoneos-arm64.deb
-Size: 116802
-MD5sum: a86e2c6b9152c111a38c7d40356c1224
-SHA1: 6dd2e6b368d926b6e1f85248b2afb7716a2be500
-SHA256: 479d3c14f57d68f8ecfba7dca6b376345bcf2b112706e805ebe17d688fa1eaaa
+Filename: ./debs/com.hunter.simsfreeplay_119.0.1-2_iphoneos-arm64.deb
+Size: 123952
+MD5sum: 4887479c4cb22e1ae43f1112621e1997
+SHA1: 2841b1277dfd18bec4bb17e481e007d3d0103e5a
+SHA256: 63a331872e78c5fd4a5d3741cfc5c05e90de758663e4baadf3c5354b184b29d8
 Section: Tweaks
 Description: Features: 0 Cost / Free Shopping, Unlimited Currencies, Gain on Spend, Add +5M Simoleons/+50K LP/+50K SP, XP & Reward Multiplier, Instant Level Up (+8 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1141,16 +1141,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.simsfreeplay.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.simsfreeplay.json
 
 Package: com.hunter.simsfreeplay
-Version: 119.0.1-1
+Version: 119.0.1-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
-Installed-Size: 532
+Installed-Size: 564
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.simsfreeplay_119.0.1-1_iphoneos-arm64e.deb
-Size: 215474
-MD5sum: 2690828cc92906613665b82b4b788ca7
-SHA1: 895795a9b7b09eedf90f3f2b603c015f576a6b19
-SHA256: df6854b17b56318accf5259bc329036c21079f6cdf287e9b5f6c7c7427f18ffd
+Filename: ./debs/com.hunter.simsfreeplay_119.0.1-2_iphoneos-arm64e.deb
+Size: 228950
+MD5sum: c73ec3ed9626e3605f1a939c97c5a708
+SHA1: ae918b5bde186cd029ae25bbe368bfaa22e7a0a2
+SHA256: 448d0663677280b7c309f18026c1b237f482fd3bd03fc9f3e5828e032920cbf6
 Section: Tweaks
 Description: Features: 0 Cost / Free Shopping, Unlimited Currencies, Gain on Spend, Add +5M Simoleons/+50K LP/+50K SP, XP & Reward Multiplier, Instant Level Up (+8 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1159,16 +1159,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.simsfreeplay.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.simsfreeplay.json
 
 Package: com.hunter.sor4
-Version: 1.4.7-1
+Version: 1.4.7-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
-Installed-Size: 596
+Installed-Size: 644
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.sor4_1.4.7-1_iphoneos-arm64.deb
-Size: 146828
-MD5sum: fa50bc0473b5f44a35b5ee704ac15232
-SHA1: 9b2645165511101fa96727ae1ecdea31fbbc6120
-SHA256: f87e560b9176a4e7e3806c312d90cb84c554d8084984a35ba30a331d762d2249
+Filename: ./debs/com.hunter.sor4_1.4.7-2_iphoneos-arm64.deb
+Size: 153836
+MD5sum: f6afeb879b05b130a4c06e9f8bc68f23
+SHA1: 10b18ddff9568b902ac83e508b6da3dc6a1d8103
+SHA256: e87b7741937620431b215c8887248a6d03c00ef37bb121ef28a7cfee4e7c5df9
 Section: Tweaks
 Description: Features: Infinite Life (Player & Allies), No Special Move Life Cost, Player Super Armor (No Hitstun), Enable Damage Multiplier, Damage Multiplier, One-Hit Kill (1000x Damage), Unbreakable Weapons & Infinite Ammo, Infinite Stars (99 Stars & 0 Cost) (+1 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1177,16 +1177,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.sor4.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.sor4.json
 
 Package: com.hunter.sor4
-Version: 1.4.7-1
+Version: 1.4.7-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
-Installed-Size: 596
+Installed-Size: 644
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.sor4_1.4.7-1_iphoneos-arm64e.deb
-Size: 272414
-MD5sum: 1063450b21798e16ae68333318cd8ebf
-SHA1: 97f957e00776bc5fa837e5952f810d64b2217bd8
-SHA256: 5d9f3b778d615350dfe652d44c8179621cfde36753b0b695ba1c85a278bc9a3b
+Filename: ./debs/com.hunter.sor4_1.4.7-2_iphoneos-arm64e.deb
+Size: 284524
+MD5sum: ebc10e06d1a8bbbf8473dd4533b9c490
+SHA1: 16070f3602eaf13965fd173cfe894fc6c19328b8
+SHA256: 52fefa85cc0b49a3c952ffa202709480e140c374b6e08dfae35edc7d9a46b1f8
 Section: Tweaks
 Description: Features: Infinite Life (Player & Allies), No Special Move Life Cost, Player Super Armor (No Hitstun), Enable Damage Multiplier, Damage Multiplier, One-Hit Kill (1000x Damage), Unbreakable Weapons & Infinite Ammo, Infinite Stars (99 Stars & 0 Cost) (+1 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1195,16 +1195,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.sor4.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.sor4.json
 
 Package: com.hunter.starsailors
-Version: 1.3.10
+Version: 1.4.08
 Architecture: iphoneos-arm64
 Maintainer: m0hammed <https://t.me/m0hmm3d>
 Installed-Size: 532
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.hunter.starsailors_1.3.10_iphoneos-arm64.deb
-Size: 114452
-MD5sum: e67d7398bf6dd95cd26af2ad362df827
-SHA1: a33388f4a90e0e90b5b6055d1212a17c60d1cdd4
-SHA256: fd0e91e87340d1313e12f8ba2ea70b41d8b6333338874ba0d95f655b33b40bb3
+Filename: ./debs/com.hunter.starsailors_1.4.08_iphoneos-arm64.deb
+Size: 122072
+MD5sum: d2ad0462d63a0f3137eb907f46481f7e
+SHA1: ce008ae3326ac582117c365fc4277601bcbdb29c
+SHA256: c8312e5b3334c29f379cc5ab58e6117b61dd9fad18ccba3f32e2ec37efd778ba
 Section: Tweaks
 Description: Features: Full Ally Protection (God Mode), Zero Skill Cooldown, Always Ready Skills, Full SP Gauge (100 SP), Constant Burst State, Custom Game Speed Multiplier | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -1213,16 +1213,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.starsailors.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.starsailors.json
 
 Package: com.hunter.starsailors
-Version: 1.3.10
+Version: 1.4.08
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed <https://t.me/m0hmm3d>
 Installed-Size: 532
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.hunter.starsailors_1.3.10_iphoneos-arm64e.deb
-Size: 211606
-MD5sum: 43bcaabcf210eecc9d7123b4717ca2c7
-SHA1: 2ef54961f146104ae12f6975955263c926af1d92
-SHA256: e9388be0167b9c1f2e1f1a65a9a553bc94747f1fc7723ebd0e2a3fc8f4f5f5e4
+Filename: ./debs/com.hunter.starsailors_1.4.08_iphoneos-arm64e.deb
+Size: 226428
+MD5sum: aa60a5474be7c838423dad1654c6fa26
+SHA1: e92608cbb6f546eb78373ab6e126968dcf32228c
+SHA256: 641c458942f8d42f5b0a5df50b8fa5bf96b8b2bae3f8c9017705ff7b8334ef34
 Section: Tweaks
 Description: Features: Full Ally Protection (God Mode), Zero Skill Cooldown, Always Ready Skills, Full SP Gauge (100 SP), Constant Burst State, Custom Game Speed Multiplier | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -1231,16 +1231,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.hunter.starsailors.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.starsailors.json
 
 Package: com.hunter.stellasora
-Version: 2.0.0-1
+Version: 2.0.0-2
 Architecture: iphoneos-arm64
 Maintainer: Hunter <https://t.me/k_770>
-Installed-Size: 532
+Installed-Size: 580
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.stellasora_2.0.0-1_iphoneos-arm64.deb
-Size: 121012
-MD5sum: 4d50012db03075a34abc33150f8c02a8
-SHA1: 684c8be4fc67896c8595623a8d50fe097601bbc7
-SHA256: bbad7fc94fb9834c4cd6d22169177c1f0fe81b5a924f1c95136d9846064ab43c
+Filename: ./debs/com.hunter.stellasora_2.0.0-2_iphoneos-arm64.deb
+Size: 128142
+MD5sum: e5556c2211ad65e3916efa42adf7453c
+SHA1: becbc94d1dc7f4af2537ddf60bf6fedd26c4b0b3
+SHA256: a969bfd5565afe1dcf466207ed2c21a6fc885c217d7ed6b942dedcc5e070d7ae
 Section: Tweaks
 Description: Features: Activate Pro God Preset, God Mode (Invincible), HP Multiplier (1x-50x), Defense Multiplier (1x-50x), 1-Hit Kill Enemies, Damage Multiplier (1x-100x), Attack Stat Multiplier (1x-50x), Instant Full Heal Party | Telegram: @m0hmm3d
 Author: Hunter <https://t.me/k_770>
@@ -1250,16 +1250,16 @@ Sileodepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.stellasora
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.stellasora.json
 
 Package: com.hunter.stellasora
-Version: 2.0.0-1
+Version: 2.0.0-2
 Architecture: iphoneos-arm64e
 Maintainer: Hunter <https://t.me/k_770>
-Installed-Size: 532
+Installed-Size: 580
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.stellasora_2.0.0-1_iphoneos-arm64e.deb
-Size: 221448
-MD5sum: 104763f20eb749257a05edb3fe5ef454
-SHA1: 20574acee18428ecef8f1b261d33a768fb1c5dde
-SHA256: 64a990c84a43e8fe602a06cc4807cd4d33d4db6080dbbf866201dc490e0db32e
+Filename: ./debs/com.hunter.stellasora_2.0.0-2_iphoneos-arm64e.deb
+Size: 233320
+MD5sum: c421988d4d562b27802aeba4aadaa0d2
+SHA1: 80172ecabb5de273c7b3e68174e53d589f29d646
+SHA256: fe4b09865f2ce483b0660a9614f92479ea84d06aa6b473db466b54d44fd60986
 Section: Tweaks
 Description: Features: Activate Pro God Preset, God Mode (Invincible), HP Multiplier (1x-50x), Defense Multiplier (1x-50x), 1-Hit Kill Enemies, Damage Multiplier (1x-100x), Attack Stat Multiplier (1x-50x), Instant Full Heal Party | Telegram: @m0hmm3d
 Author: Hunter <https://t.me/k_770>
@@ -1269,16 +1269,16 @@ Sileodepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.stellasora
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.stellasora.json
 
 Package: com.hunter.wwmcheats
-Version: 1.0.29-1
+Version: 1.0.29-2
 Architecture: iphoneos-arm64
 Maintainer: Hunter <https://t.me/k_770>
-Installed-Size: 532
+Installed-Size: 564
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.wwmcheats_1.0.29-1_iphoneos-arm64.deb
-Size: 123578
-MD5sum: 70628735333bfa374425bca5ecf6735d
-SHA1: 2477794f5150bf453b3398646d7600ddd3d0e835
-SHA256: 3c7272a34ebe3c5ab6d5c78272b7eda4b0c1654d7481fddb7c05af40d246f4af
+Filename: ./debs/com.hunter.wwmcheats_1.0.29-2_iphoneos-arm64.deb
+Size: 129178
+MD5sum: 1664bf42243cbfb6b68780b433d9e101
+SHA1: 7aa8e4c7ea340269aa37aea5a8c1c68737724a51
+SHA256: 35be1c20a94ec3bf14903e11350432c38846c6bf6adf49ab11ee0edd655fb8c6
 Section: Tweaks
 Description: Features: God Mode (No HP Loss & 0 Enemy Damage), Damage Multiplier (1x-50x), Move Speed Multiplier (1x-5x) | Telegram: @m0hmm3d
 Author: Hunter <https://t.me/k_770>
@@ -1288,16 +1288,16 @@ Sileodepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.wwmcheats.
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.wwmcheats.json
 
 Package: com.hunter.wwmcheats
-Version: 1.0.29-1
+Version: 1.0.29-2
 Architecture: iphoneos-arm64e
 Maintainer: Hunter <https://t.me/k_770>
-Installed-Size: 532
+Installed-Size: 564
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.hunter.wwmcheats_1.0.29-1_iphoneos-arm64e.deb
-Size: 230436
-MD5sum: 788b068bed5af9f596b6032320056411
-SHA1: 134aaaa4b61a55ca21098f75c2da49e1d995dfa8
-SHA256: 292110aafc890e452a1bce8e35a639d435202554e4be298b230f755867c7b742
+Filename: ./debs/com.hunter.wwmcheats_1.0.29-2_iphoneos-arm64e.deb
+Size: 240426
+MD5sum: d52c3d27fa73a765a9489c47b804efc8
+SHA1: e766ef91a517ddf991fa149f993a04f83b33a878
+SHA256: 0687f1c8964daf7f68533e156423e2e8dc24a22939b5834e2dcfbeb26f6db1d1
 Section: Tweaks
 Description: Features: God Mode (No HP Loss & 0 Enemy Damage), Damage Multiplier (1x-50x), Move Speed Multiplier (1x-5x) | Telegram: @m0hmm3d
 Author: Hunter <https://t.me/k_770>
@@ -1307,16 +1307,16 @@ Sileodepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.wwmcheats.
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.hunter.wwmcheats.json
 
 Package: com.m0hammed.angellegion
-Version: 1.0.0
+Version: 1.0.0-1
 Architecture: iphoneos-arm64
 Maintainer: m0hammed <https://t.me/m0hmm3d>
-Installed-Size: 532
+Installed-Size: 548
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.m0hammed.angellegion_1.0.0_iphoneos-arm64.deb
-Size: 116112
-MD5sum: 1140ba7eec8007480fa1f1ac018c96a5
-SHA1: e54b691d58a82344c09682775f82b8393a0277d8
-SHA256: b4d0b8a50b728717a1ffc33aa68bc79a66d7111f1a8ca49ff25ff75000ff637f
+Filename: ./debs/com.m0hammed.angellegion_1.0.0-1_iphoneos-arm64.deb
+Size: 124078
+MD5sum: 3f1c7beb88d4cde96e7210631046bdf0
+SHA1: 42c40b7aac7c9360144063aa873a021d7f9d2215
+SHA256: bacde0c05a58ceae9a90f85750bfc8ff9d37e926948182194bbde0dbbf2a2444
 Section: Tweaks
 Description: Features: Damage Multiplier (1x-100x), High Burst Mode, Full Skill Energy (MP), Unlimited Tactical AP/Move, Full Ally Protection, Weaken Enemies (1 HP & 0 Shield), Freeze Enemy Energy, Force Battle Victory | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -1325,16 +1325,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.m0hammed.angellegion.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.m0hammed.angellegion.json
 
 Package: com.m0hammed.angellegion
-Version: 1.0.0
+Version: 1.0.0-1
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed <https://t.me/m0hmm3d>
-Installed-Size: 532
+Installed-Size: 548
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.m0hammed.angellegion_1.0.0_iphoneos-arm64e.deb
-Size: 214102
-MD5sum: 93619f7d56d2925fb1f4b205cca3653b
-SHA1: cc4ce9f41e8da74ff0a943cfcba9c4f946ecdb28
-SHA256: bbe18b5585a8fe0f8d021c416925975df03ec35e1369e6385a21c6cbab176be0
+Filename: ./debs/com.m0hammed.angellegion_1.0.0-1_iphoneos-arm64e.deb
+Size: 227742
+MD5sum: b76d00a06ebe310be77bd65a42657aae
+SHA1: ee8c5250c6ccf2829a2ac345157457c8e1016b9d
+SHA256: eb8de22e0657ab9e2e49f0ba9911c029a774094d510d130b650e93b34be9c672
 Section: Tweaks
 Description: Features: Damage Multiplier (1x-100x), High Burst Mode, Full Skill Energy (MP), Unlimited Tactical AP/Move, Full Ally Protection, Weaken Enemies (1 HP & 0 Shield), Freeze Enemy Energy, Force Battle Victory | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -1369,9 +1369,9 @@ Installed-Size: 216
 Depends: firmware (>= 14.0), mobilesubstrate
 Filename: ./debs/com.m0hammed.instapro_5.0.1_iphoneos-arm64e.deb
 Size: 71166
-MD5sum: 599780461103800ea8a048a95ff4aea5
-SHA1: 5578a600e3dfa4f975e732ff6768755034184a3e
-SHA256: 140b9b27251d8ee16811eb828dbf17f9f497094faf9b116a97b90a6054991aec
+MD5sum: 0043d1b7c83ebda805d71139a8a602de
+SHA1: 3ce621ab38673f18b6cb3e641b435a83815e217a
+SHA256: b1e7ae7b850844a04014ae51d147b792c77891c04419f27a33598a33b8b07039
 Section: Tweaks
 Priority: optional
 Description: Features: Download Feed Media (HD), Download Reels & Stories, Ghost Mode (Anonymous Stories), Hide DM Read Receipts, Hide Typing Indicator, Block All Ads & Sponsored Posts, Copy Comments, Bios & Captions, Full HD Profile Picture Zoom | Telegram: @m0hmm3d
@@ -1381,16 +1381,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.m0hammed.instapro.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.m0hammed.instapro.json
 
 Package: com.m0hammed.petitplanet
-Version: 1.0.0
+Version: 1.0.0-1
 Architecture: iphoneos-arm64
 Maintainer: m0hammed <https://t.me/m0hmm3d>
-Installed-Size: 564
+Installed-Size: 616
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.m0hammed.petitplanet_1.0.0_iphoneos-arm64.deb
-Size: 125046
-MD5sum: ee0bff9bede6f0fdb2538d2e6e2a08cf
-SHA1: c92d4a1c0455a0bf5ad93bd870e4df807322b1e4
-SHA256: 17958f4075b411400545832888080a3fa6a3af79ff9f8427e8f6b6e4786bcd8b
+Filename: ./debs/com.m0hammed.petitplanet_1.0.0-1_iphoneos-arm64.deb
+Size: 132248
+MD5sum: 9f3e647b088d43636b004dfa416f5e39
+SHA1: 6b41cc13317bccde1c422160568a39256b26419e
+SHA256: 2c7ea21d8916e8690567211a3054b3e1ce12aa10d938a1281b36eba748229e77
 Section: Tweaks
 Description: Features: Pause Creature AI, Scale Creature Size, Gather Nearby Entities, Action & Chopping Speed Multiplier, Zero Cooldown & Instant Hold, Full Stamina & Durability, Auto-Collect Drops, Resource Multiplier | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -1399,16 +1399,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.m0hammed.petitplanet.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.m0hammed.petitplanet.json
 
 Package: com.m0hammed.petitplanet
-Version: 1.0.0
+Version: 1.0.0-1
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed <https://t.me/m0hmm3d>
-Installed-Size: 564
+Installed-Size: 616
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
-Filename: ./debs/com.m0hammed.petitplanet_1.0.0_iphoneos-arm64e.deb
-Size: 228868
-MD5sum: 1f490c3897ba387db29af54fa8182f23
-SHA1: abcd78bb2b41a92107ae3bd1c642c191f4048e16
-SHA256: b4c2b32e41329ed27fdd97acea64322f57db0fd61c20a496ac6615596180cab6
+Filename: ./debs/com.m0hammed.petitplanet_1.0.0-1_iphoneos-arm64e.deb
+Size: 241114
+MD5sum: 6d9cc512fd8e7c2971cba7ca3cc9c949
+SHA1: 90ced83d7b84fa595a03aaf8caf359bbc05f7882
+SHA256: 97d9030fb877fd725786cefdc89cad84007ba821a3c421700f46c07eaac1d0cc
 Section: Tweaks
 Description: Features: Pause Creature AI, Scale Creature Size, Gather Nearby Entities, Action & Chopping Speed Multiplier, Zero Cooldown & Instant Hold, Full Stamina & Durability, Auto-Collect Drops, Resource Multiplier | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -1417,16 +1417,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.m0hammed.petitplanet.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.m0hammed.petitplanet.json
 
 Package: com.m0hammed.punishinggrayraven
-Version: 4.9-1
+Version: 4.9-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
-Installed-Size: 292
+Installed-Size: 312
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.m0hammed.punishinggrayraven_4.9-1_iphoneos-arm64.deb
-Size: 112688
-MD5sum: bf97b18bb36c3331e2a32bc6e664600f
-SHA1: f2c6c55fb2ef784c7cc4fb45f9349e1791184188
-SHA256: ceb4a37b2e7dcfc314385699d4e5aa9deb8a34b81fca6187c9cea9348702fab2
+Filename: ./debs/com.m0hammed.punishinggrayraven_4.9-2_iphoneos-arm64.deb
+Size: 116916
+MD5sum: 51c95b5248710987854196a74e8b99c2
+SHA1: b2eba9248040e6886db18a8b180c05316e2b2303
+SHA256: 7b33b9f9a5fa49619bfe380f03cfa534d1c8f1b1162fc97d84a90b83cbf5ca36
 Section: Tweaks
 Description: Features: Enable Pro God Preset, God Mode (Invincible), Defense Multiplier, 1-Hit Kill Enemies, Damage Multiplier, Attack Stat Multiplier, 100% Critical Hit, Infinite Dodge Energy (+6 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1435,16 +1435,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.m0hammed.punishinggrayraven.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.m0hammed.punishinggrayraven.json
 
 Package: com.m0hammed.punishinggrayraven
-Version: 4.9-1
+Version: 4.9-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
-Installed-Size: 292
+Installed-Size: 312
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.m0hammed.punishinggrayraven_4.9-1_iphoneos-arm64e.deb
-Size: 136536
-MD5sum: 46c55f46a1ae33c9d8a5508e6e600be7
-SHA1: e6b5b1850ac426eb614d2c837d100f60f5edbea5
-SHA256: cf5964139890ed44e57fcf2d0773b68502a02c24de1bc779bbea47baa21d48ac
+Filename: ./debs/com.m0hammed.punishinggrayraven_4.9-2_iphoneos-arm64e.deb
+Size: 142486
+MD5sum: f1f00c38166300fc028f7823bbd8cf2d
+SHA1: 5d874a0a87481322c6e013a3c731f0e7b613208f
+SHA256: ba8970602afbe938567a563b03c5cecd48da1c234ba65d5623729ec9be22d048
 Section: Tweaks
 Description: Features: Enable Pro God Preset, God Mode (Invincible), Defense Multiplier, 1-Hit Kill Enemies, Damage Multiplier, Attack Stat Multiplier, 100% Critical Hit, Infinite Dodge Energy (+6 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1453,16 +1453,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.m0hammed.punishinggrayraven.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.m0hammed.punishinggrayraven.json
 
 Package: com.m0hammed.sololevelingarise
-Version: 1.5.26-1
+Version: 1.5.26-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed (@m0hmm3d)
-Installed-Size: 292
+Installed-Size: 296
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.m0hammed.sololevelingarise_1.5.26-1_iphoneos-arm64.deb
-Size: 109960
-MD5sum: 09a154aa7901427df630b6858f5d8681
-SHA1: f0fcdaa8f942823f7d930a7aed618ddc9f95b2f4
-SHA256: 27432177ce73719f484af2b161e57fa7d52a6a376ceed3753e0864dbc26a8fc5
+Filename: ./debs/com.m0hammed.sololevelingarise_1.5.26-2_iphoneos-arm64.deb
+Size: 114692
+MD5sum: b4b04ffc711ca14087e35b406616032b
+SHA1: eeec202e7c84507ccc80ffc23c60d28375589d2c
+SHA256: a92b848ae6b7d9e8e80709900a5565d7f5093f334b00114406f2e2d473e1c3a2
 Section: Tweaks
 Description: Features: Enable Damage Multiplier, Damage Multiplier (1x - 200x), Enable Defense Multiplier, Defense Multiplier (1x - 200x), Auto Hunter & Shadow Ally Detection, Check Active Hooks & Player Link | Telegram: @m0hmm3d
 Author: m0hammed (@m0hmm3d)
@@ -1471,16 +1471,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.m0hammed.sololevelingarise.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.m0hammed.sololevelingarise.json
 
 Package: com.m0hammed.sololevelingarise
-Version: 1.5.26-1
+Version: 1.5.26-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed (@m0hmm3d)
-Installed-Size: 292
+Installed-Size: 296
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.m0hammed.sololevelingarise_1.5.26-1_iphoneos-arm64e.deb
-Size: 133062
-MD5sum: 3d72e18b5cc4766cf8633a58fe51e86b
-SHA1: 9c2125932c1a35a5807962602993f98625f01e71
-SHA256: 004b2d4b04d488c4747005b6cb1f42fb24ed1bb1862431484f23e449484a15ce
+Filename: ./debs/com.m0hammed.sololevelingarise_1.5.26-2_iphoneos-arm64e.deb
+Size: 139782
+MD5sum: 146c9ff87c9ade5c30e705c2518b6a43
+SHA1: 2ad7120f4a949c3f0547d1991611fa75fdc80d07
+SHA256: 5377f78ec243e3d03bfbda40d5489a22cd62fdda4979d7c872f7b84b29d88e19
 Section: Tweaks
 Description: Features: Enable Damage Multiplier, Damage Multiplier (1x - 200x), Enable Defense Multiplier, Defense Multiplier (1x - 200x), Auto Hunter & Shadow Ally Detection, Check Active Hooks & Player Link | Telegram: @m0hmm3d
 Author: m0hammed (@m0hmm3d)
@@ -1489,18 +1489,18 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.m0hammed.sololevelingarise.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.m0hammed.sololevelingarise.json
 
 Package: com.m0hammed.stardive
-Version: 1.05.00-1
+Version: 1.05.00-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
-Installed-Size: 612
+Installed-Size: 644
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: com.hunter.stardivemenu
 Replaces: com.hunter.stardivemenu, com.hunter.mhmenu, com.m0hammed.mhmenu
-Filename: ./debs/com.m0hammed.stardive_1.05.00-1_iphoneos-arm64.deb
-Size: 149576
-MD5sum: e15c20aa8efc76ffdeeec4d43fe23fd8
-SHA1: 5b60707d5b90d89e4c6b6bcb3d0017736dd7909a
-SHA256: ee82d5f9d500e00659a628ef5404dfb49a52ea7b9cede10f324dc83c8d98ee9b
+Filename: ./debs/com.m0hammed.stardive_1.05.00-2_iphoneos-arm64.deb
+Size: 156750
+MD5sum: 4d1b31cee1f9196853e84f579e257436
+SHA1: 14d64f6e6f4323c28bcbb3b28f4a11edafcb4ccc
+SHA256: 783d8f9fd17f916cebaf9f29662aa86c51c59d3925337a268fdbd27cf8263298
 Section: Tweaks
 Description: Features: God Mode (Invincible), Immortal (Death Bypass), Restore Full Health (Max HP), One-Hit Kill (Monsters & Bosses), Damage Multiplier (Boss & Mob), Always Critical Hit (100% Crit), No Skill & Tag Cooldown, Infinite Stamina / Dodge / Dash (+13 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1509,18 +1509,18 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.m0hammed.stardive.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.m0hammed.stardive.json
 
 Package: com.m0hammed.stardive
-Version: 1.05.00-1
+Version: 1.05.00-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
-Installed-Size: 612
+Installed-Size: 644
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: com.hunter.stardivemenu
 Replaces: com.hunter.stardivemenu, com.hunter.mhmenu, com.m0hammed.mhmenu
-Filename: ./debs/com.m0hammed.stardive_1.05.00-1_iphoneos-arm64e.deb
-Size: 273878
-MD5sum: 8585b1a96eb5361fc0968d439d308634
-SHA1: a8c0b97ee0afd567f3a905933a2691f144b4e5f7
-SHA256: d5ca1143d3108b3b1539af1ae0637870dae4d732f414074cdfea73907f823c1f
+Filename: ./debs/com.m0hammed.stardive_1.05.00-2_iphoneos-arm64e.deb
+Size: 286328
+MD5sum: 634b501cf0e50c2cfb1ff8e7f20dcf4b
+SHA1: 66a41129f09cafd7cafe2d870522f4864fd61a93
+SHA256: 787a96e8092e5bb3ad7265805c83e65a626ab85dceaf45f589afc8c6100e28b5
 Section: Tweaks
 Description: Features: God Mode (Invincible), Immortal (Death Bypass), Restore Full Health (Max HP), One-Hit Kill (Monsters & Bosses), Damage Multiplier (Boss & Mob), Always Critical Hit (100% Crit), No Skill & Tag Cooldown, Infinite Stamina / Dodge / Dash (+13 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1529,16 +1529,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.m0hammed.stardive.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.m0hammed.stardive.json
 
 Package: com.m0hammed.swordofchaos
-Version: 16.0.1-1
+Version: 16.0.1-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
-Installed-Size: 644
+Installed-Size: 680
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.m0hammed.swordofchaos_16.0.1-1_iphoneos-arm64.deb
-Size: 152208
-MD5sum: 03fcb0d954eaaca16aec6010786bfc32
-SHA1: d804d7ef7311765ffa8de447078e60790d5976e9
-SHA256: d611dbfe3d9cf63066fc287bd74146f89ee12ac68ce62f59b105fd027699c0f1
+Filename: ./debs/com.m0hammed.swordofchaos_16.0.1-2_iphoneos-arm64.deb
+Size: 157982
+MD5sum: 2b0b884bce8a6678d509de478e37853e
+SHA1: 304ccbf143efcc35b2918374e426cac44b7798bd
+SHA256: 123924f7e3db0218160d9e4bad7a8911c1cf2ae8b049ed737491d57a22fedde0
 Section: Tweaks
 Description: Features: God Mode (Invincible), One-Hit Kill (Enemy 0 HP), Damage Multiplier (1x-100x), Attack Stat Multiplier (1x-50x), Defense / Shield Multiplier (1x-50x), No Skill Cooldowns, Infinite MP / Stamina, Instant Heal Player & Pet, Kill All Map Monsters | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1547,16 +1547,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.m0hammed.swordofchaos.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.m0hammed.swordofchaos.json
 
 Package: com.m0hammed.swordofchaos
-Version: 16.0.1-1
+Version: 16.0.1-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
-Installed-Size: 644
+Installed-Size: 680
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.m0hammed.swordofchaos_16.0.1-1_iphoneos-arm64e.deb
-Size: 284506
-MD5sum: e132ebdae7ebf91872b2fcdb75555726
-SHA1: 20f42b11a00abd40acc6aa8dc5efe83f16f12330
-SHA256: dd933e8ecb63d3b2d20f53466f5e9210dc9928b67c1f081a5884cb7cf0fb53a8
+Filename: ./debs/com.m0hammed.swordofchaos_16.0.1-2_iphoneos-arm64e.deb
+Size: 296938
+MD5sum: 2ecba56acb8b19eb841731689cdce64f
+SHA1: db3bd86a64a0405a23cfb887b791867b7b4bba95
+SHA256: a3989e0bcf78dee7e99dd4cafeb6e504a6995064c7eba18e6981f9a83dfc439c
 Section: Tweaks
 Description: Features: God Mode (Invincible), One-Hit Kill (Enemy 0 HP), Damage Multiplier (1x-100x), Attack Stat Multiplier (1x-50x), Defense / Shield Multiplier (1x-50x), No Skill Cooldowns, Infinite MP / Stamina, Instant Heal Player & Pet, Kill All Map Monsters | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1571,10 +1571,10 @@ Maintainer: m0hammed <https://t.me/m0hmm3d>
 Installed-Size: 372
 Depends: firmware (>= 14.0), mobilesubstrate | ellekit
 Filename: ./debs/com.m0hammed.tiktokpro_1.2.0_iphoneos-arm64.deb
-Size: 68968
-MD5sum: 3e3f9329d7d25398f1af1df61f597697
-SHA1: a092cd0891c57071c1811a48be975cdebfa9bd75
-SHA256: 9f8b976684b6e473079ea5bd5658fcc4e8087f573c3965acf28dfb210889313f
+Size: 69020
+MD5sum: ef108b9e3494d129a79b94f943af3738
+SHA1: 93e383c4362efef6a90e5417a55e66f14f81c98f
+SHA256: 29ec24e41703e718555d79b16e05fcfd0c20e80f4f8803843f61c0647647c314
 Section: Tweaks
 Description: Features: No-Watermark Video/Photo/Audio Download, Block Ads & Lives, One-Tap Caption Translation, Auto-Scroll & Clean Mode, Like/Follow Confirmations, HD Avatar Zoom, Face ID Lock | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -1589,10 +1589,10 @@ Maintainer: m0hammed <https://t.me/m0hmm3d>
 Installed-Size: 372
 Depends: firmware (>= 14.0), mobilesubstrate | ellekit
 Filename: ./debs/com.m0hammed.tiktokpro_1.2.0_iphoneos-arm64e.deb
-Size: 117458
-MD5sum: 85b49c693afdd138a96ceca874a3fba8
-SHA1: 035f3601dd99cc9c187d7bbe99b9f0309894c510
-SHA256: 6cdce7643cecc037ee5946295853d92bd7d1e5f36bc9423613c638bc8867ac3b
+Size: 117456
+MD5sum: 8a25c579a6ded07eb57682393e99ca0c
+SHA1: 17ce5e052a4302f8d141205c7488b99dd5c17d9b
+SHA256: f7df3ef18f34ddd51b87adc1fab6937051ac19100b9397c148c59fc413e7f75d
 Section: Tweaks
 Description: Features: No-Watermark Video/Photo/Audio Download, Block Ads & Lives, One-Tap Caption Translation, Auto-Scroll & Clean Mode, Like/Follow Confirmations, HD Avatar Zoom, Face ID Lock | Telegram: @m0hmm3d
 Author: m0hammed <https://t.me/m0hmm3d>
@@ -1601,16 +1601,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.m0hammed.tiktokpro.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.m0hammed.tiktokpro.json
 
 Package: com.madfingergames.legends.modmenu
-Version: 1.8.8-1
+Version: 1.8.8-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
-Installed-Size: 612
+Installed-Size: 644
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.madfingergames.legends.modmenu_1.8.8-1_iphoneos-arm64.deb
-Size: 151622
-MD5sum: 3ba9721d61b8076a017767c5bd8d45f2
-SHA1: 187f6b3e904f7dac33f0c7da6cd4ec8e38636792
-SHA256: 276fc7fa9ab303416251e2f3ab2c31f36755858b0869aba2873c5df6b7347a5b
+Filename: ./debs/com.madfingergames.legends.modmenu_1.8.8-2_iphoneos-arm64.deb
+Size: 156858
+MD5sum: 603925b6fdc00672291870be24520bbe
+SHA1: e3898f137f25fa263160ea63450d706fcd983b56
+SHA256: cf5fce8aa235b88a0380f47453deaa3fb5f07e2afbdcfd453aff7d42a44de51a
 Section: Tweaks
 Description: Features: One-Hit Kill, Damage Multiplier, Always Critical Hit, Always Weak Spot, Freeze Enemy HP, God Mode (Invincible), Auto Max Health, Unlimited Ammo (+9 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1619,16 +1619,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.madfingergames.legends.modmenu.p
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.madfingergames.legends.modmenu.json
 
 Package: com.madfingergames.legends.modmenu
-Version: 1.8.8-1
+Version: 1.8.8-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
-Installed-Size: 612
+Installed-Size: 644
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.madfingergames.legends.modmenu_1.8.8-1_iphoneos-arm64e.deb
-Size: 281700
-MD5sum: e2a2c52ba6bfbc24610449ba8cd4f0a6
-SHA1: eb104f22775adf1f7adf7bddd997e208335aff4a
-SHA256: b934a26166e1dabd9e244adca2008100c00817c57cb4b55a3a360e0f299323ad
+Filename: ./debs/com.madfingergames.legends.modmenu_1.8.8-2_iphoneos-arm64e.deb
+Size: 293894
+MD5sum: 40160a2667ffdb31b90e2599707b4ad8
+SHA1: a6dca4fe0152510040705e5ae94aa06d8ef2e0d8
+SHA256: 9350c78e272d418336a6b96e7830516bed5d5f58cf3089adfa2d907ae6068c33
 Section: Tweaks
 Description: Features: One-Hit Kill, Damage Multiplier, Always Critical Hit, Always Weak Spot, Freeze Enemy HP, God Mode (Invincible), Auto Max Health, Unlimited Ammo (+9 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1637,16 +1637,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/com.madfingergames.legends.modmenu.p
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.madfingergames.legends.modmenu.json
 
 Package: com.networkcentury.xzy.modmenu
-Version: 3.3.0-1
+Version: 3.3.0-2
 Architecture: iphoneos-arm64
 Maintainer: Hunter <https://t.me/k_770>
-Installed-Size: 532
+Installed-Size: 580
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.networkcentury.xzy.modmenu_3.3.0-1_iphoneos-arm64.deb
-Size: 116298
-MD5sum: 5c5637bbf935f5bcb068c87d04a4a082
-SHA1: eb0e520b6a4e7e93666b758c1af0ae38401e6631
-SHA256: 249eb7c1bdecb33760a3601250d08afe2e4c5c0bf5bb6c88b75be8d169fb38b3
+Filename: ./debs/com.networkcentury.xzy.modmenu_3.3.0-2_iphoneos-arm64.deb
+Size: 123314
+MD5sum: 1d43eda1c48232c3bc00b7706ba7430b
+SHA1: 20d803164472bc97422fc92b178c8ad6c1a78eb8
+SHA256: cd16c9703271d900c4db38b29a7795393faee9732412e36118aa7ff87550bf27
 Section: Tweaks
 Description: Features: One-Hit Kill, Damage Multiplier (1x-50x), Max Outgoing Damage Ratio, God Mode (Invincible), Auto Lock Full HP, Infinite Shield Absorb, Dumb Enemies (Freeze AI), Bypass Enemy Shields, Freeze Enemy HP, Unlimited Ammo & Ex Skills, Infinite Boost, Game Speed & 120 FPS | Telegram: @m0hmm3d
 Author: Hunter <https://t.me/k_770>
@@ -1656,16 +1656,16 @@ Sileodepiction: https://uae0o.github.io/ios-mod/depictions/com.networkcentury.xz
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.networkcentury.xzy.modmenu.json
 
 Package: com.networkcentury.xzy.modmenu
-Version: 3.3.0-1
+Version: 3.3.0-2
 Architecture: iphoneos-arm64e
 Maintainer: Hunter <https://t.me/k_770>
-Installed-Size: 532
+Installed-Size: 580
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.networkcentury.xzy.modmenu_3.3.0-1_iphoneos-arm64e.deb
-Size: 215010
-MD5sum: 4e7a9f6fcc8842d9f678e27b27bc5a83
-SHA1: 0be441e10fe598ae2339a96f928937b8416d7cc2
-SHA256: e55535e3a674d2a846cacc70c23ef4c651ad7b37737f0ae4abcc43480a8ea87d
+Filename: ./debs/com.networkcentury.xzy.modmenu_3.3.0-2_iphoneos-arm64e.deb
+Size: 228710
+MD5sum: b8e5015ccaf5fb812df40f31e41df25a
+SHA1: ac93c4646ea889b13171ce3ba2fc950485c04f9d
+SHA256: 9136b235ad58f707c2f831a7fb838fb23cea56253d810237c3e6a539de50da9b
 Section: Tweaks
 Description: Features: One-Hit Kill, Damage Multiplier (1x-50x), Max Outgoing Damage Ratio, God Mode (Invincible), Auto Lock Full HP, Infinite Shield Absorb, Dumb Enemies (Freeze AI), Bypass Enemy Shields, Freeze Enemy HP, Unlimited Ammo & Ex Skills, Infinite Boost, Game Speed & 120 FPS | Telegram: @m0hmm3d
 Author: Hunter <https://t.me/k_770>
@@ -1675,16 +1675,16 @@ Sileodepiction: https://uae0o.github.io/ios-mod/depictions/com.networkcentury.xz
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/com.networkcentury.xzy.modmenu.json
 
 Package: crimsonheart2
-Version: 1.3.9-1
+Version: 1.3.9-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
 Installed-Size: 564
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/crimsonheart2_1.3.9-1_iphoneos-arm64.deb
-Size: 120898
-MD5sum: db407031dec5299bfedcc5aad7f80ce3
-SHA1: 01b5c62adf162bffb48b56ae544edb996645d078
-SHA256: 84a85ea3a3f1b2366fe52161a26cb940b0ef13a79a76d6e9e1386434f785c2e4
+Filename: ./debs/crimsonheart2_1.3.9-2_iphoneos-arm64.deb
+Size: 127796
+MD5sum: e9c40b79b192242550c55dcae00f09db
+SHA1: bf62a907674b64daf92969019ac13d6fed82cf0e
+SHA256: 7eac3b217f0013b5526c1166bea3995b5f4675fb0576bbe382885239edfc41e0
 Section: Tweaks
 Description: Features: Enable God Preset, God Mode (Invincible), Defense Multiplier, One-Hit Kill, 100% Critical & Never Miss, Final Damage Multiplier, P.Atk & M.Atk Stat Multiplier, Infinite MP (+14 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1693,16 +1693,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/crimsonheart2.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/crimsonheart2.json
 
 Package: crimsonheart2
-Version: 1.3.9-1
+Version: 1.3.9-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
 Installed-Size: 564
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/crimsonheart2_1.3.9-1_iphoneos-arm64e.deb
-Size: 225142
-MD5sum: 4c6065a244cf94a35c9f8f8bc35de092
-SHA1: af7ada6c10bd6e8d70aadbbb90c0ae7e4c7e9ead
-SHA256: 3ade6b4a71ec5aede4897c4ed2c7c236dc7d142e8d2456e4ffcd763a039ec9ea
+Filename: ./debs/crimsonheart2_1.3.9-2_iphoneos-arm64e.deb
+Size: 235930
+MD5sum: fa4e9843267b19822a88062736ac79ef
+SHA1: c6f8a20cb56ef690bcdd19769aa77133119ba21d
+SHA256: 812c4f0f45e59baba9ee0a7390a344e365fdc760ce667528d89c43551b8b6df5
 Section: Tweaks
 Description: Features: Enable God Preset, God Mode (Invincible), Defense Multiplier, One-Hit Kill, 100% Critical & Never Miss, Final Damage Multiplier, P.Atk & M.Atk Stat Multiplier, Infinite MP (+14 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1711,16 +1711,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/crimsonheart2.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/crimsonheart2.json
 
 Package: onmyoji
-Version: 1.8.21-1
+Version: 1.8.21-2
 Architecture: iphoneos-arm64
 Maintainer: m0hammed
-Installed-Size: 532
+Installed-Size: 564
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/onmyoji_1.8.21-1_iphoneos-arm64.deb
-Size: 112756
-MD5sum: e3c3bfc11c8d6de8a548d88cb5bddf10
-SHA1: e2186293ed15f35cd0d0e77b7b4be9b00788f57d
-SHA256: f8e9aaeed19a21af02403a753910c5b3534c5abc21aec49bfda5296291566afc
+Filename: ./debs/onmyoji_1.8.21-2_iphoneos-arm64.deb
+Size: 119766
+MD5sum: c1e927e8db88993ad1fca3781839af1d
+SHA1: 012cf8428ff7afdc63a1a132a64f225ddcde2a06
+SHA256: 369948439721885cdd8f80afb21610a0bf173f8ecc9b527aa266ad1bd5139124
 Section: Tweaks
 Description: Features: God Mode (Invincible Allies), Auto-Max Ally HP, Ally MaxHP Multiplier, Ally Defense Multiplier, Instant Full Heal Allies, 1-Hit Kill Enemies, Outgoing Damage Multiplier, Ally Attack Stat Multiplier (+11 more) | Telegram: @m0hmm3d
 Author: m0hammed
@@ -1729,16 +1729,16 @@ Icon: https://uae0o.github.io/ios-mod/icons/onmyoji.png
 SileoDepiction: https://uae0o.github.io/ios-mod/depictions/onmyoji.json
 
 Package: onmyoji
-Version: 1.8.21-1
+Version: 1.8.21-2
 Architecture: iphoneos-arm64e
 Maintainer: m0hammed
-Installed-Size: 532
+Installed-Size: 564
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/onmyoji_1.8.21-1_iphoneos-arm64e.deb
-Size: 208226
-MD5sum: d720b9fe25b2feddba1162f932c9c990
-SHA1: 32d4579c16b729d2f546fe404e3e3089e94161e0
-SHA256: a23927f139ec8a9487aaed445aa3bac08a95d27f2975c27bd2cfc2f5c5c8bc07
+Filename: ./debs/onmyoji_1.8.21-2_iphoneos-arm64e.deb
+Size: 220398
+MD5sum: 506a4a80293505189f0f108bed1c6ffe
+SHA1: a35809ec36957b6561e2bac7b76f7c48afd86317
+SHA256: 9393a2f83507216d050d62ccea5edb73163c9322434510f94e4e678f0188601c
 Section: Tweaks
 Description: Features: God Mode (Invincible Allies), Auto-Max Ally HP, Ally MaxHP Multiplier, Ally Defense Multiplier, Instant Full Heal Allies, 1-Hit Kill Enemies, Outgoing Damage Multiplier, Ally Attack Stat Multiplier (+11 more) | Telegram: @m0hmm3d
 Author: m0hammed

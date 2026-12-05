@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ✨ Star Sailors Mod Menu (v1.3.10)\nPro Glass UI Mod Menu for **Star Sailors** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Full Ally Protection (God Mode)** — Blocks incoming HP damage for all player units\n- **Zero Skill Cooldown** — Removes turn/time cooldowns on all character skills\n- **Always Ready Skills** — Unlocks skill availability every turn\n- **Full SP Gauge (100 SP)** — Keeps SP gauge maxed at 100 for ultimate skills\n- **Constant Burst State** — Maintains permanent Burst mode in battle\n- **Custom Game Speed Multiplier** — Adjustable battle speed multiplier\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "markdown": "### ✨ Star Sailors Mod Menu (v1.4.08)\nPro Glass UI Mod Menu for **Star Sailors** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Full Ally Protection (God Mode)** — Blocks incoming HP damage for all player units\n- **Zero Skill Cooldown** — Removes turn/time cooldowns on all character skills\n- **Always Ready Skills** — Unlocks skill availability every turn\n- **Full SP Gauge (100 SP)** — Keeps SP gauge maxed at 100 for ultimate skills\n- **Constant Burst State** — Maintains permanent Burst mode in battle\n- **Custom Game Speed Multiplier** — Adjustable battle speed multiplier\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
           "useSpacing": true
         },
         {
@@ -37,7 +37,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.3.10"
+          "text": "1.4.08"
         },
         {
           "class": "DepictionTableTextView",

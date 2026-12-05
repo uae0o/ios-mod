@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ✨ Resonance Solstice Mod Menu (v1.7.0)\nPro Glass UI Mod Menu for **Resonance Solstice** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Smart Anti-Overkill Cap** — Automatically caps damage to enemy HP + Shield for clean logs\n- **Safe Min-Damage Floor** — Prevents 0-damage combat log anomalies\n- **Damage Multiplier (1x - 50x)** — Boosts unit & train battle outgoing damage\n- **High Burst / 1-Hit (HP-Capped)** — Instant 1-hit clear within safe HP cap\n- **Defense Multiplier & Damage Reduction** — Scales down incoming enemy damage\n- **God Mode (Protected)** — Keeps ally units & train protected in combat\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "markdown": "### ✨ Resonance Solstice Mod Menu (v1.7.0-1)\nPro Glass UI Mod Menu for **Resonance Solstice** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Smart Anti-Overkill Cap** — Automatically caps damage to enemy HP + Shield for clean logs\n- **Safe Min-Damage Floor** — Prevents 0-damage combat log anomalies\n- **Damage Multiplier (1x - 50x)** — Boosts unit & train battle outgoing damage\n- **High Burst / 1-Hit (HP-Capped)** — Instant 1-hit clear within safe HP cap\n- **Defense Multiplier & Damage Reduction** — Scales down incoming enemy damage\n- **God Mode (Protected)** — Keeps ally units & train protected in combat\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
           "useSpacing": true
         },
         {
@@ -37,7 +37,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.7.0"
+          "text": "1.7.0-1"
         },
         {
           "class": "DepictionTableTextView",

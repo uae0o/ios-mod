@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ✨ Neverness to Everness Mod Menu (v1.5.0-1)\nPro Glass UI Mod Menu for **Neverness to Everness** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **God Mode** — Block all incoming damage & prevent character death\n- **One-Hit Kill** — Deal instant lethal damage to enemies\n- **Oracle Stone Auto-Open** — Maximizes Oracle Stone open/pickup radius & auto-triggers\n- **Gift & Treasure Auto-Unlock** — Bypasses chest locks & auto-opens Gift/Treasure boxes\n- **Auto Collapse Magic Boxes** — Instantly solves & collapses Magic Box puzzles\n- **5x Multi Magic Spin** — Triggers `5x` rapid spins per Magic Spin start request\n- **Auto Claim Bank Awards** — Automatically requests Score, Quest & Manual Bank awards\n- **Claim All Bank Awards & Quests** — 1-Tap claim for all Bank Heist rewards\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "markdown": "### ✨ Neverness to Everness Mod Menu (v1.5.0-2)\nPro Glass UI Mod Menu for **Neverness to Everness** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **God Mode** — Block all incoming damage & prevent character death\n- **One-Hit Kill** — Deal instant lethal damage to enemies\n- **Oracle Stone Auto-Open** — Maximizes Oracle Stone open/pickup radius & auto-triggers\n- **Gift & Treasure Auto-Unlock** — Bypasses chest locks & auto-opens Gift/Treasure boxes\n- **Auto Collapse Magic Boxes** — Instantly solves & collapses Magic Box puzzles\n- **5x Multi Magic Spin** — Triggers `5x` rapid spins per Magic Spin start request\n- **Auto Claim Bank Awards** — Automatically requests Score, Quest & Manual Bank awards\n- **Claim All Bank Awards & Quests** — 1-Tap claim for all Bank Heist rewards\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
           "useSpacing": true
         },
         {
@@ -37,7 +37,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.5.0-1"
+          "text": "1.5.0-2"
         },
         {
           "class": "DepictionTableTextView",

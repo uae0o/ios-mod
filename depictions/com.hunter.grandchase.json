@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ✨ GrandChase Mod Menu (v2.9.4-1)\nPro Glass UI Mod Menu for **GrandChase** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **God Mode** — Block all incoming damage to player & allies\n- **One-Hit Kill** — Deal 999M damage to all enemies\n- **Damage Multiplier (`1x – 100x`)** — Scale player & ally damage dealt across all attack types\n- **Enemy Damage Multiplier (`0.0x – 2.0x`)** — Scale enemy damage (`0.0x` = harmless)\n- **Player Max HP (`1x – 50x`)** — Multiply player & ally Max HP (syncs spawn HP automatically)\n- **Player ATK (`1x – 50x`)** — Multiply player & ally Physical & Magical ATK live\n- **Player DEF (`1x – 50x`)** — Multiply player & ally DEF + damage reduction\n- **Enemy Max HP (`0.1x – 1.0x`)** — Scale enemy Max HP & clamp current HP down\n- **Enemy DEF (`0.0x – 1.0x`)** — Scale enemy DEF (`0.0x` = ignore enemy DEF completely)\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "markdown": "### ✨ GrandChase Mod Menu (v2.9.4-2)\nPro Glass UI Mod Menu for **GrandChase** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **God Mode** — Block all incoming damage to player & allies\n- **One-Hit Kill** — Deal 999M damage to all enemies\n- **Damage Multiplier (`1x – 100x`)** — Scale player & ally damage dealt across all attack types\n- **Enemy Damage Multiplier (`0.0x – 2.0x`)** — Scale enemy damage (`0.0x` = harmless)\n- **Player Max HP (`1x – 50x`)** — Multiply player & ally Max HP (syncs spawn HP automatically)\n- **Player ATK (`1x – 50x`)** — Multiply player & ally Physical & Magical ATK live\n- **Player DEF (`1x – 50x`)** — Multiply player & ally DEF + damage reduction\n- **Enemy Max HP (`0.1x – 1.0x`)** — Scale enemy Max HP & clamp current HP down\n- **Enemy DEF (`0.0x – 1.0x`)** — Scale enemy DEF (`0.0x` = ignore enemy DEF completely)\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
           "useSpacing": true
         },
         {
@@ -37,7 +37,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "2.9.4-1"
+          "text": "2.9.4-2"
         },
         {
           "class": "DepictionTableTextView",

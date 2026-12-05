@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ✨ Silver and Blood Mod Menu (v1.4.5)\nPro Glass UI Mod Menu for **Silver and Blood** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Damage Multiplier (1x - 50x)** — Scales outgoing ally damage across Global/EU/AP regions\n- **High Burst Mode** — Maximum burst damage multiplier against bosses\n- **Full Bloodsoul & Zero-Cost Skills** — Infinite Bloodsoul & 0 energy skill casting\n- **Custom Battle Speed** — Adjustable battle speed multiplier\n- **Full Ally Protection** — Endless HP protection for all allies\n- **Defense Multiplier** — Boosts ally defense & damage mitigation\n- **Weaken Enemy Attack** — Scales down incoming enemy attack damage\n- **Pause Enemy AI** — Freezes enemy AI actions during combat\n- **Heal All Allies & Clear Current Wave** — Instant one-tap team heal and wave clear\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "markdown": "### ✨ Silver and Blood Mod Menu (v1.4.5-1)\nPro Glass UI Mod Menu for **Silver and Blood** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Damage Multiplier (1x - 50x)** — Scales outgoing ally damage across Global/EU/AP regions\n- **High Burst Mode** — Maximum burst damage multiplier against bosses\n- **Full Bloodsoul & Zero-Cost Skills** — Infinite Bloodsoul & 0 energy skill casting\n- **Custom Battle Speed** — Adjustable battle speed multiplier\n- **Full Ally Protection** — Endless HP protection for all allies\n- **Defense Multiplier** — Boosts ally defense & damage mitigation\n- **Weaken Enemy Attack** — Scales down incoming enemy attack damage\n- **Pause Enemy AI** — Freezes enemy AI actions during combat\n- **Heal All Allies & Clear Current Wave** — Instant one-tap team heal and wave clear\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
           "useSpacing": true
         },
         {
@@ -37,7 +37,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.4.5"
+          "text": "1.4.5-1"
         },
         {
           "class": "DepictionTableTextView",

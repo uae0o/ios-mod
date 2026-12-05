@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ✨ Persona 5: The Phantom X Mod Menu (v4.13.1-1)\nPro Glass UI Mod Menu for **Persona 5: The Phantom X** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Activate All Chests, Third Eye & Full Radar**\n- **Reveal All Palace & City Treasure Chests on Map**\n- **Open / Interact Loaded Treasure Chests Now**\n- **Show All Treasure Chests & Unvisited Rooms**\n- **Auto-Open Nearby Treasure Chests**\n- **Always-On Third Eye (Gold Glow on Chests)**\n- **Treasure Chest Open / Interact Distance (`1x – 20x`)**\n- **Reveal All Distance-Hidden MiniMap Icons**\n- **Unlock All Map Blocks & Clear Fog**\n- **Hide Patrol NPC Cones on MiniMap**\n- **Map Detect Distance (`1x – 20x`)**\n- **Icon Around Distance (`1x – 20x`)**\n- **Map Icon Scale (`0.5x – 5.0x`)**\n- **Palace Nutrient & Puzzle Boost**\n- **Local Minigame / Shooting 1-Hit**\n- **Local Sandbox HP / Shield Preview**\n- **Local Damage Multiplier (`1x – 50x`)**\n- **Local Defense / Shield Multiplier (`1x – 50x`)**\n- **Local HP Multiplier (`1x – 50x`)**\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "markdown": "### ✨ Persona 5: The Phantom X Mod Menu (v4.13.1-2)\nPro Glass UI Mod Menu for **Persona 5: The Phantom X** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Activate All Chests, Third Eye & Full Radar**\n- **Reveal All Palace & City Treasure Chests on Map**\n- **Open / Interact Loaded Treasure Chests Now**\n- **Show All Treasure Chests & Unvisited Rooms**\n- **Auto-Open Nearby Treasure Chests**\n- **Always-On Third Eye (Gold Glow on Chests)**\n- **Treasure Chest Open / Interact Distance (`1x – 20x`)**\n- **Reveal All Distance-Hidden MiniMap Icons**\n- **Unlock All Map Blocks & Clear Fog**\n- **Hide Patrol NPC Cones on MiniMap**\n- **Map Detect Distance (`1x – 20x`)**\n- **Icon Around Distance (`1x – 20x`)**\n- **Map Icon Scale (`0.5x – 5.0x`)**\n- **Palace Nutrient & Puzzle Boost**\n- **Local Minigame / Shooting 1-Hit**\n- **Local Sandbox HP / Shield Preview**\n- **Local Damage Multiplier (`1x – 50x`)**\n- **Local Defense / Shield Multiplier (`1x – 50x`)**\n- **Local HP Multiplier (`1x – 50x`)**\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
           "useSpacing": true
         },
         {
@@ -37,7 +37,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "4.13.1-1"
+          "text": "4.13.1-2"
         },
         {
           "class": "DepictionTableTextView",

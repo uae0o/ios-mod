@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "### ✨ Angel Legion Mod Menu (v1.0.0)\nPro Glass UI Mod Menu for **Angel Legion** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Damage Multiplier (1x - 100x)** — Multiplies ally attack & skill damage in battle\n- **High Burst Mode** — Instant maximum burst damage against enemy squads\n- **Full Skill Energy (MP)** — Locks ally skill energy at full capacity\n- **Unlimited Tactical AP / Move** — Unlimited movement & tactical action points\n- **Full Ally Protection** — Protects allies from taking fatal damage\n- **Defense Damage Reduction** — Reduces incoming enemy damage across all stages\n- **Weaken Enemies (1 HP & 0 Shield)** — Drops enemy HP to 1 and strips shields\n- **Freeze Enemy Energy / AP** — Prevents enemies from charging skills or acting\n- **Force Battle Victory** — Triggers battle victory state on demand\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
+          "markdown": "### ✨ Angel Legion Mod Menu (v1.0.0-1)\nPro Glass UI Mod Menu for **Angel Legion** by **m0hammed** (`@m0hmm3d`) — supports both **Rootless (`arm64`)** and **RootHide (`arm64e`)**.\n\n### 🔥 Mod Features\n- **Damage Multiplier (1x - 100x)** — Multiplies ally attack & skill damage in battle\n- **High Burst Mode** — Instant maximum burst damage against enemy squads\n- **Full Skill Energy (MP)** — Locks ally skill energy at full capacity\n- **Unlimited Tactical AP / Move** — Unlimited movement & tactical action points\n- **Full Ally Protection** — Protects allies from taking fatal damage\n- **Defense Damage Reduction** — Reduces incoming enemy damage across all stages\n- **Weaken Enemies (1 HP & 0 Shield)** — Drops enemy HP to 1 and strips shields\n- **Freeze Enemy Energy / AP** — Prevents enemies from charging skills or acting\n- **Force Battle Victory** — Triggers battle victory state on demand\n\n### 🛡️ Protection\n- **1-User License**: Each token locks automatically to the first device that activates it.",
           "useSpacing": true
         },
         {
@@ -37,7 +37,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.0"
+          "text": "1.0.0-1"
         },
         {
           "class": "DepictionTableTextView",
