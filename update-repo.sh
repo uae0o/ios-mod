@@ -135,8 +135,7 @@ for b in blocks:
         elif line.startswith("Description:") and pkg in summaries:
             new_lines.append(f"Description: {summaries[pkg]}")
         elif line.startswith("Icon:"):
-            has_icon = True
-            new_lines.append(line)
+            continue
         elif line.startswith("SileoDepiction:"):
             has_depiction = True
             new_lines.append(line)
@@ -146,7 +145,7 @@ for b in blocks:
     if pkg and not has_icon:
         icon_file = os.path.join(repo_dir, "icons", f"{pkg}.png")
         if os.path.exists(icon_file):
-            new_lines.append(f"Icon: https://uae0o.github.io/ios-mod/icons/{pkg}.png")
+            new_lines.append(f"Icon: https://uae0o.github.io/ios-mod/icons/{pkg}.png?v=2")
         else:
             new_lines.append(f"Icon: {default_icon}")
 
